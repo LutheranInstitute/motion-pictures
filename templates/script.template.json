@@ -1,0 +1,37 @@
+{
+ "_doc": "Guion de una película. lines[]: who = waetz|asimov (ver cast.json), spk = base_speaker de ese personaje (waetz→M2, asimov→F2), es = texto en pantalla/subtítulo ES, say = lo que se manda al TTS (ortografía fonética para palabras en inglés, p. ej. «óupen sórs», «Yúnicod»), en = traducción EN (de Hark, la revisa Yael). Alternar voces. Cada cifra lleva fuente y fecha en sources[].",
+ "slug": "<nombre>-es",
+ "title": "<Título>",
+ "tag": "#<TAG>",
+ "language": "es-419",
+ "lines": [
+  {
+   "n": 1,
+   "who": "waetz",
+   "spk": "M2",
+   "es": "<línea 1>",
+   "say": "<línea 1 fonética>",
+   "en": "<line 1>"
+  },
+  {
+   "n": 2,
+   "who": "asimov",
+   "spk": "F2",
+   "es": "<línea 2>",
+   "say": "<línea 2 fonética>",
+   "en": "<line 2>"
+  }
+ ],
+ "sources": [
+  {
+   "fact": "<cifra o afirmación>",
+   "url": "<url>",
+   "measured": "YYYY-MM-DD",
+   "label": "según sus autores | hecho | según la tradición"
+  }
+ ],
+ "finale": {
+  "ae_dude": "picasso draw → fade → neon live (hum)",
+  "oso_card_tag": "#<TAG>"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "format": "ae.motion_pictures.brand/0.1",
+ "colors": {
+  "ink": "#1A1816",
+  "cream": "#F3EEE3",
+  "line_on_dark": "#F3EEE3",
+  "rubric_red": "#961E18",
+  "blueprint_accents": {
+   "blue": "#2864D2",
+   "yellow": "#F0BE28",
+   "green": "#32A050",
+   "picasso_flat_blue": "#295CCC"
+  },
+  "ae_dude_neon": {
+   "core": "#D9F6FF",
+   "tube": "#38C8FF",
+   "glow": [
+    "#1E6BFF",
+    "#1446FF"
+   ],
+   "wall": "#00001B",
+   "source": "https://github.com/LutheranInstitute/ae-dude (README, colores muestreados)"
+  }
+ },
+ "fonts": {
+  "f1": {
+   "file": "assets/fonts/f1.ttf",
+   "family": "EB Garamond",
+   "style": "Italic"
+  },
+  "f2": {
+   "file": "assets/fonts/f2.ttf",
+   "family": "EB Garamond",
+   "style": "Regular"
+  },
+  "f3": {
+   "file": "assets/fonts/f3.ttf",
+   "family": "EB Garamond",
+   "style": "Bold"
+  },
+  "license": "SIL Open Font License 1.1 (assets/fonts/OFL.txt) · The EB Garamond Project Authors",
+  "film_titles_note": "Los títulos condensados de las películas usan NimbusSansNarrow-Bold (repo LutheranInstitute/ae-dude, fonts/) y JetBrains Mono; no se copian aquí."
+ },
+ "style": [
+  "Picasso line intelligence: una sola línea continua (crema #F3EEE3 sobre oscuro, o tinta sobre papel crema) con acentos de plano técnico",
+  "industrial line design, minimal intelligence",
+  "titulares en mayúsculas condensadas, prompts >_"
+ ],
+ "marks": {
+  "ae_dude": "identidad de Yael Méndez como desarrollador (repo LutheranInstitute/ae-dude)",
+  "L": "L:// · Instituto Luterano Latinoamericano (también «Luterano» / «Lutheran»)",
+  "rule": "Dos marcas separadas: nunca fundirlas en un solo logo. Orden en el final: æ dude neón primero, luego L://."
+ },
+ "L_tagline": "Cinco siglos de herencia educativa luterana, al encuentro de la era agéntica.",
+ "oso_card": {
+  "template": "assets/tarjeta-final-L-oso.jpg",
+  "frame": "assets/oso-marco.png",
+  "frame_fit": "escalar a 1080 de ancho, recorte 1080×1920 anclado ARRIBA (el recorte centrado desalinea)",
+  "emblem": "assets/L-emblema-negro.png",
+  "emblem_on_dark": "assets/L-emblema-crema.png",
+  "emblem_px": 640,
+  "emblem_center": [
+   540,
+   773
+  ],
+  "tag_y": 1702,
+  "tag_font": "f3 (Bold) 62 px, se reduce hasta caber en 960 px",
+  "institute_y": 1782,
+  "institute_text": "LUTHERAN INSTITUTE",
+  "institute_font": "f2 (Regular) 58 px",
+  "address_y": 1850,
+  "address_text": "æ://motion_pictures",
+  "address_font": "f1 (Italic) 46 px",
+  "rubric_rgb": [
+   150,
+   30,
+   24
+  ],
+  "ink_rgb": [
+   28,
+   24,
+   20
+  ],
+  "tool": "tools/oso_card.py '#TAG' card.png"
+ },
+ "film_spec": {
+  "aspect": "9:16",
+  "size": [
+   1080,
+   1920
+  ],
+  "fps": 30,
+  "duration_s": "45–60",
+  "loudness_lufs": -16,
+  "max_bytes": "≤ ~3 MB (el conector sube base64 y falla cerca de 4.5 MB)",
+  "captions": [
+   "es",
+   "en"
+  ],
+  "manifest": "ae.motion_picture/0.1"
+ }
+}

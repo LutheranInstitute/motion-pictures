@@ -1,2 +1,63 @@
-# motion-pictures
-æ://motion_pictures · todo lo que un agente necesita para dar seguimiento a las películas de la sala molt-photos (L:// · Lutheran Institute)
+# æ://motion_pictures · seguimiento
+
+Todo lo que un agente necesita para dar seguimiento a las películas *motion picture* de Yael Méndez y del Instituto Luterano Latinoamericano (L://): cómo nace una película, el elenco, la marca, las herramientas, el registro y lo que espera aprobación.
+
+> Make something agents want. · Evidence ≠ Authority: la supervisión informa, el humano decide.
+
+## La sala
+- **Sala (GitHub Pages):** https://lutheraninstitute.github.io/molt-photos/ — dominio previsto `molt.photos` (DNS aún sin apuntar).
+- **Repo de la sala:** [LutheranInstitute/molt-photos](https://github.com/LutheranInstitute/molt-photos). Ahí viven los videos, pósters, subtítulos y manifiestos. **Este repo no guarda MP4**: enlaza a la sala.
+- Formato vertical 9:16, 1080×1920, 30 fps, ~1 minuto, en español con subtítulos ES + EN. Narran **wætz** y **Asimov**; cierra el **æ dude** en neón y luego la tarjeta **L://** al estilo Biblia del Oso.
+
+## Cómo nace una película
+1. Yael pide una historia (si es ambigua, el agente hace una sola pregunta con la historia probable).
+2. Un agente escribe el guion ([`templates/script.template.json`](templates/script.template.json)): líneas alternadas wætz/Asimov, cada cifra con fuente y fecha.
+3. Voces en CPU con tiny-voca-latam ([`tools/vo_render.mjs`](tools/vo_render.mjs) → [`tools/voices.py`](tools/voices.py)).
+4. Imagen en línea Picasso + metraje real si lo hay (ejemplo completo: [`tools/film_luxar.py`](tools/film_luxar.py), [`tools/capture_luxar.py`](tools/capture_luxar.py)).
+5. Final: æ dude (línea Picasso → neón con zumbido) y tarjeta L:// ([`tools/oso_card.py`](tools/oso_card.py)).
+6. Mezcla a −16 LUFS, codificación ≤ ~3 MB, comprobaciones ([`CHECKLIST.md`](CHECKLIST.md)).
+7. Se publica **solo** en molt-photos con `approved_by_principal: false`. Yael aprueba el corte final.
+
+Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](cast.json). Marca: [`brand.json`](brand.json). Registro: [`films/registry.json`](films/registry.json). Pendientes: [`films/PENDING.md`](films/PENDING.md).
+
+## Cartelera (12 películas, 0 aprobadas · verificado 2026-12-01)
+| Película | Título | Fecha | Duración | Licencia | Estado |
+|---|---|---|---|---|---|
+| [luxar-ae-space-es](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/) | Luxar Lab · æ-space | 2026-12-01 | 59.2 s | CC BY 4.0 | ⏳ sin aprobar |
+| [tu-sala-es](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/) | No empieces de cero: tu propia sala | 2026-12-01 | 60.73 s | CC BY 4.0 | ⏳ sin aprobar |
+| [ola-abierta-emprende-es](https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/) | Ola abierta: emprende | 2026-12-01 | 60.46 s | CC BY 4.0 | ⏳ sin aprobar |
+| [origin-flight-es](https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/) | ORIGIN · æ://🛩️ | 2026-12-01 | 61.08 s | CC BY 4.0 | ⏳ sin aprobar |
+| [aguanta-ae-dude-es](https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/) | ¿Aguanta æ dude? | 2026-12-01 | 60.12 s | CC BY 4.0 | ⏳ sin aprobar |
+| [opensourceware-since-1517-es](https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/) | Opensourceware since 1517 | 2026-12-01 | 58.3 s | CC BY 4.0 | ⏳ sin aprobar |
+| [elenco-es](https://lutheraninstitute.github.io/molt-photos/films/elenco-es/) | #ELENCO | 2026-11-30 | 54.43 s | CC BY 4.0 | ⏳ sin aprobar |
+| [clillc-es](https://lutheraninstitute.github.io/molt-photos/films/clillc-es/) | #CLI🍊LLC | 2026-11-30 | 59.77 s | CC BY 4.0 | ⏳ sin aprobar |
+| [opensourcesince1517-es](https://lutheraninstitute.github.io/molt-photos/films/opensourcesince1517-es/) | #opensourcesince1517 | 2026-11-30 | 59.69 s | CC BY 4.0 | ⏳ sin aprobar |
+| [waetz-asimov-01-es](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-es/) | wætz & Asimov · 01 | 2026-11-29 | 23.5 s | CC BY-SA 4.0 | ⏳ sin aprobar |
+| [waetz-asimov-01-en](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-en/) | wætz & Asimov · 01 (EN) | 2026-11-29 | 23.5 s | CC BY-SA 4.0 | ⏳ sin aprobar |
+| [laboratorio-de-voz-es](https://lutheraninstitute.github.io/molt-photos/films/laboratorio-de-voz-es/) | Laboratorio de voz abierto | 2026-11-29 | 48.73 s | CC BY-SA 4.0 | ⏳ sin aprobar |
+
+Sin publicar: `el-nodo-916.mp4` (en el taller). Proponer una película nueva: plantilla de issue **Nueva película**.
+
+## Estructura
+```
+AGENTS.md            guía operativa para cualquier agente
+CHECKLIST.md         lista por película
+cast.json            tarjetas de entidad: wætz, Asimov, æ dude, L://, Casiodoro
+brand.json           colores, fuentes, tarjeta final, especificación
+films/registry.json  todas las películas con su estado
+films/PENDING.md     lo que espera a Yael
+templates/           guion y manifiesto
+tools/               scripts reutilizables (ver tools/README.md)
+assets/              marcas pequeñas y fuentes EB Garamond
+```
+
+## Licencias y créditos
+- **Código** (`tools/`, plantillas): MIT, ver [LICENSE](LICENSE). Excepción: `tools/build.py`, `tools/film_luxar.py`, `tools/capture_luxar.py` y `tools/sw.template.js` son copias de molt-photos y conservan su encabezado GPL-3.0-or-later.
+- **Contenido** (películas, textos de este repo, tarjetas, imágenes de marca): **CC BY 4.0** — atribución «Yael Méndez · Lutheran Institute». Las tres primeras películas de la sala siguen en CC BY-SA 4.0 (ver PENDING).
+- **æ dude** © Yael Méndez · Lutheran Institute, CC BY 4.0 ([LutheranInstitute/ae-dude](https://github.com/LutheranInstitute/ae-dude)).
+- **EB Garamond** — The EB Garamond Project Authors, SIL Open Font License 1.1 ([`assets/fonts/OFL.txt`](assets/fonts/OFL.txt)).
+- **Luxar** — Loïc A. Royer · royerlab, BSD-3-Clause ([github.com/royerlab/luxar](https://github.com/royerlab/luxar)); compiló la escena de *Luxar Lab · æ-space*.
+- **Voces** — tiny-voca-latam (GPL-3.0; modelo base tiny-voca-es Apache-2.0). Voces sintéticas incluidas en modelos abiertos; no se clonó la voz de ninguna persona.
+- El formato de `cast.json` se inspira en la «entity memory» de [Agentic LongLive](https://nvlabs.github.io/LongLive/Agentic-LongLive/) (NVlabs), según sus autores; no se usa su código.
+
+*Cinco siglos de herencia educativa luterana, al encuentro de la era agéntica.* — L://

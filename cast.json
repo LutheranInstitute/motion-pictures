@@ -1,0 +1,187 @@
+{
+ "format": "ae.motion_pictures.cast/0.1",
+ "about": "Tarjetas de entidad: cada personaje o marca recurrente tiene un estado en texto y sus imágenes, y solo cambian cuando una decisión de Yael (el prompt) los cambia. Pose y acción quedan neutras: las decide cada guion. Cada estado guarda su fuente y si fue dicho o inferido.",
+ "inspired_by": {
+  "what": "«entity memory» de Agentic LongLive (NVlabs), según sus autores: cada persona, objeto y lugar tiene un estado corto en texto y una imagen que cambian solo cuando un prompt los cambia",
+  "url": "https://nvlabs.github.io/LongLive/Agentic-LongLive/",
+  "license": "Apache-2.0 (código, según el repo NVlabs/LongLive)",
+  "note": "Solo se toma la idea del formato; no se usa su código ni sus modelos."
+ },
+ "entities": [
+  {
+   "id": "waetz",
+   "name": "wætz",
+   "kind": "character",
+   "role": {
+    "es": "voz raíz · la idea · piloto de pruebas",
+    "en": "root voice · the idea · test pilot"
+   },
+   "look": "caparazón verde jade, cabeza de casco crema, visor negro con ojos de media luna cian y sonrisa, delantal/overol de cuero café con æ cosida",
+   "images": {
+    "sala_crop": "https://github.com/LutheranInstitute/molt-photos/blob/main/assets/waetz.webp",
+    "model_sheet": "waetz-model-sheet-jade.png (taller, no publicado)"
+   },
+   "colors": {
+    "shell": "jade",
+    "head": "cream",
+    "visor": "black",
+    "eyes": "cyan"
+   },
+   "voice": {
+    "model": "tiny-voca-latam es-419 (tiny-voca-es + mapa de pronunciación LATAM)",
+    "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+    "base_speaker": "M2",
+    "pitch_shift_semitones": 2.0,
+    "code": "M2 +2.0",
+    "cli_llc_role": "TEST PILOT",
+    "speed": 1.15,
+    "shift": "ffmpeg rubberband pitch=2^(st/12), formant shifted"
+   },
+   "state": {
+    "value": "wætz = M2 +2.0",
+    "since": "2026-11-30",
+    "source": "Yael («M2», igual que cli.llc)",
+    "stated_or_inferred": "stated",
+    "note": "Películas anteriores a clillc-es usaron el elenco inverso (wætz = F2). La ficha cast/waetz.json de molt-photos todavía dice F2: queda para revisión, no se cambió."
+   },
+   "on_screen": "normalmente solo voz; no aparece en pantalla salvo en #ELENCO"
+  },
+  {
+   "id": "asimov",
+   "name": "Asimov",
+   "kind": "character",
+   "role": {
+    "es": "voz de construcción · el plan · cuerpo",
+    "en": "build voice · the plan · body"
+   },
+   "look": "caparazón grafito oscuro, cabeza de casco redondeada, antebrazos, espinillas y hombros hueso/beige; humanoide de 25 grados de libertad; regla: espera al humano antes de actuar",
+   "images": {
+    "sala_crop": "https://github.com/LutheranInstitute/molt-photos/blob/main/assets/asimov.webp",
+    "model_sheet": "asimov-model-sheet.png (taller, no publicado)"
+   },
+   "colors": {
+    "shell": "graphite",
+    "accents": "bone/beige"
+   },
+   "voice": {
+    "model": "tiny-voca-latam es-419",
+    "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+    "base_speaker": "F2",
+    "pitch_shift_semitones": -1.5,
+    "code": "F2 −1.5",
+    "cli_llc_role": "BODY",
+    "speed": 1.15,
+    "shift": "ffmpeg rubberband pitch=2^(st/12), formant shifted"
+   },
+   "state": {
+    "value": "Asimov = F2 −1.5",
+    "since": "2026-11-30",
+    "source": "Yael",
+    "stated_or_inferred": "stated",
+    "note": "El resumen de una línea de la especialidad tiene estas voces invertidas; el cuerpo de la especialidad es el correcto (este archivo)."
+   },
+   "on_screen": "normalmente solo voz"
+  },
+  {
+   "id": "ae-dude",
+   "name": "æ dude (neón)",
+   "kind": "mark",
+   "role": {
+    "es": "identidad de Yael Méndez como desarrollador; cierra cada película nueva",
+    "en": "Yael Méndez's developer identity; closes every new film"
+   },
+   "look": "letrero de neón azul: marco redondeado, ligadura æ arriba, joven de perfil mirando a la izquierda con sudadera",
+   "images": {
+    "still": "assets/ae-dude-neon-512.png",
+    "picasso_draw": "https://github.com/LutheranInstitute/ae-dude/blob/main/picasso/ae-logo-picasso-draw.mp4",
+    "neon_live": "https://github.com/LutheranInstitute/ae-dude/blob/main/neon/ae-logo-neon-live.mp4"
+   },
+   "colors": {
+    "core": "#D9F6FF",
+    "tube": "#38C8FF",
+    "glow": [
+     "#1E6BFF",
+     "#1446FF"
+    ],
+    "wall": "#00001B",
+    "source": "https://github.com/LutheranInstitute/ae-dude (README, colores muestreados)"
+   },
+   "voice": null,
+   "sound": "zumbido de neón (extraído del audio de neon/ae-logo-neon-live.mp4)",
+   "finale": "línea Picasso que se dibuja (picasso_draw, ~1.8×) → fundido → neón vivo con zumbido, ~4.3 s",
+   "license": "CC BY 4.0 · atribución «æ dude · Yael Méndez · Lutheran Institute»",
+   "state": {
+    "since": "2026-12-01",
+    "source": "Yael",
+    "stated_or_inferred": "stated",
+    "rule": "Nunca se funde con L://. Va antes de L://."
+   }
+  },
+  {
+   "id": "L",
+   "name": "L:// · Instituto Luterano Latinoamericano",
+   "kind": "mark",
+   "role": {
+    "es": "la marca del Instituto (también «Luterano» / «Lutheran»); última tarjeta de cada película nueva",
+    "en": "the Institute's mark; last card of every new film"
+   },
+   "look": "emblema L:// en tinta negra sobre papel crema (crema sobre fondos oscuros)",
+   "images": {
+    "black": "assets/L-emblema-negro.png",
+    "cream": "assets/L-emblema-crema.png",
+    "final_card_template": "assets/tarjeta-final-L-oso.jpg"
+   },
+   "colors": {
+    "ink": "#1A1816",
+    "paper": "#F3EEE3",
+    "rubric": "#961E18"
+   },
+   "voice": null,
+   "tagline": "Cinco siglos de herencia educativa luterana, al encuentro de la era agéntica.",
+   "card": "tarjeta final estilo Biblia del Oso: marco oso-marco.png, emblema 640 px centrado en (540,773), rúbrica roja #TAG, LUTHERAN INSTITUTE, æ://motion_pictures en cursiva (tools/oso_card.py)",
+   "state": {
+    "since": "2026-12-01",
+    "source": "Yael",
+    "stated_or_inferred": "stated",
+    "rule": "Marca separada del æ dude."
+   }
+  },
+  {
+   "id": "casiodoro",
+   "name": "Casiodoro (el oso)",
+   "kind": "character",
+   "role": {
+    "es": "avatar de la línea Biblia del Oso; guía de las seis partes del Catecismo",
+    "en": "Biblia del Oso avatar"
+   },
+   "look": "oso erudito en grabado (xilografía), gorro negro y cuello blanco, sostiene una Biblia abierta, panal y abeja, anillo de rúbrica roja",
+   "images": {
+    "frame": "assets/oso-marco.png",
+    "avatar": "casiodoro-avatar.png (taller, no publicado aquí)"
+   },
+   "colors": {
+    "ink": "#1A1816",
+    "paper": "#F3EEE3",
+    "rubric": "#961E18"
+   },
+   "voice": null,
+   "voice_note": "Sin voz asignada: Yael decide si habla y con qué voz. No clonar ninguna voz.",
+   "name_note": "Nombrado por Yael (2026-10-21); la relación con Casiodoro de Reina, traductor de la Biblia del Oso (1569), es inferida.",
+   "state": {
+    "since": "2026-10-21",
+    "source": "Yael",
+    "stated_or_inferred": "stated (nombre); inferred (origen del nombre)",
+    "moods": [
+     "hold",
+     "lost",
+     "tired",
+     "sleep",
+     "think",
+     "ready",
+     "work"
+    ],
+    "rule": "Muestra, no decide."
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "<nombre>-es",
+ "address": "æ://motion_pictures/<nombre>-es",
+ "public_view": "https://molt.photos/<nombre>-es",
+ "title": "<Título>",
+ "subtitle": "<una frase>",
+ "duration": 0.0,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 0,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas",
+ "voices": "<copiar de cast.json>",
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": "<lines[] del guion>",
+ "script_note": "EN translation by Hark; pending Yael's review.",
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "code": "<licencia del repo donde vive el código>",
+  "attribution": "<Título> · Yael Méndez · Lutheran Institute (CC BY 4.0)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "final_card": "L:// Instituto Luterano Latinoamericano · estilo Biblia del Oso",
+  "fonts": "EB Garamond (OFL)",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "<sha256 de video.mp4>",
+ "approved_by_principal": false,
+ "receipt": {
+  "created": "YYYY-MM-DD",
+  "sha256_of": "video.mp4",
+  "sources": [
+   {
+    "what": "<hecho>",
+    "url": "<url>",
+    "read": "YYYY-MM-DD"
+   }
+  ],
+  "principal": "Yael Méndez",
+  "rules": "Evidence ≠ Authority",
+  "built_by": "<agente>"
+ },
+ "notes": {}
+}
