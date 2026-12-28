@@ -1,6 +1,9 @@
 # Pendiente de Yael · Awaiting Yael
 
-Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **16 películas en la sala; 7 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
+Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **22 películas en la sala; 13 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
+
+## Zacapamericana · Zacapa.ai (6 cortos de Yael)
+Aprobada por Yael («Ambos», 2026-12-28): serie propia, video enlazado desde el Space de Hugging Face CommandPrompt/ae. Pendiente: **licencia de los videos** (el README del Space dice MIT, sin licencia aparte para medios) y no hay subtítulos.
 
 ## Sin aprobar
 | Película | Fecha | Estado |
