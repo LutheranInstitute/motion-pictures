@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-28 (CST)",
- "count": 13,
+ "count": 14,
  "approved": 7,
  "unpublished": [
   {
@@ -14,6 +14,27 @@
   }
  ],
  "films": [
+  {
+   "slug": "aprender-computacion-2027-es",
+   "title": "¿Cómo aprender computación en 2027?",
+   "date": "2026-12-28",
+   "duration_s": 60.47,
+   "language": "es-419",
+   "sha256_video": "7f397f701d250473e8134beb89a642c1fbc6ea29288374903446d268fe5f992b",
+   "bytes": 2884027,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (tools/film_aprender.py, tools/oso_card.py)",
+   "approved_by_principal": false,
+   "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/aprender-computacion-2027-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/aprender-computacion-2027-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/aprender-computacion-2027-es/manifest.json",
+   "open_notes": [
+    "Revisar el corte y los subtítulos EN (traducción de Hark).",
+    "Guion en voseo, como la publicación de Yael; el taller capturado usa tú.",
+    "No enviada a ningún lado."
+   ]
+  },
   {
    "slug": "iaamano-es",
    "title": "IA a Mano ✍️ · un pasaje a la vez",

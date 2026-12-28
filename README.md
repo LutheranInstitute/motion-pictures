@@ -20,9 +20,10 @@ Todo lo que un agente necesita para dar seguimiento a las películas *motion pic
 
 Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](cast.json). Marca: [`brand.json`](brand.json). Registro: [`films/registry.json`](films/registry.json). Pendientes: [`films/PENDING.md`](films/PENDING.md).
 
-## Cartelera (12 películas, 0 aprobadas · verificado 2026-12-01)
+## Cartelera (14 películas, 7 aprobadas · verificado 2026-12-28)
 | Película | Título | Fecha | Duración | Licencia | Estado |
 |---|---|---|---|---|---|
+| [aprender-computacion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/aprender-computacion-2027-es/) | ¿Cómo aprender computación en 2027? | 2026-12-28 | 60.47 s | CC BY 4.0 | ⏳ sin aprobar |
 | [iaamano-es](https://lutheraninstitute.github.io/molt-photos/films/iaamano-es/) | IA a Mano ✍️ · un pasaje a la vez | 2026-12-28 | 60.47 s | CC BY 4.0 | ⏳ sin aprobar |
 | [luxar-ae-space-es](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/) | Luxar Lab · æ-space | 2026-12-01 | 59.2 s | CC BY 4.0 | ✅ aprobada |
 | [tu-sala-es](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/) | No empieces de cero: tu propia sala | 2026-12-01 | 60.73 s | CC BY 4.0 | ✅ aprobada |

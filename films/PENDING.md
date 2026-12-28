@@ -1,10 +1,11 @@
 # Pendiente de Yael · Awaiting Yael
 
-Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **13 películas en la sala; 7 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
+Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **14 películas en la sala; 7 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
 
 ## Sin aprobar
 | Película | Fecha | Estado |
 |---|---|---|
+| [aprender-computacion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/aprender-computacion-2027-es/) · ¿Cómo aprender computación en 2027? | 2026-12-28 | sin aprobar · no enviada; guion en voseo (como la publicación de Yael) |
 | [iaamano-es](https://lutheraninstitute.github.io/molt-photos/films/iaamano-es/) · IA a Mano ✍️ · un pasaje a la vez | 2026-12-28 | sin aprobar · pensada para Flick AI Film Festival (9:16), no enviada |
 | [elenco-es](https://lutheraninstitute.github.io/molt-photos/films/elenco-es/) · #ELENCO | 2026-11-30 | sin aprobar |
 | [opensourcesince1517-es](https://lutheraninstitute.github.io/molt-photos/films/opensourcesince1517-es/) · #opensourcesince1517 | 2026-11-30 | sin aprobar |
@@ -16,7 +17,7 @@ Aprobadas (2026-12-19): ola-abierta-emprende-es, tu-sala-es, luxar-ae-space-es, 
 
 ## Otros pendientes
 - **el-nodo-916.mp4**: existe en el taller, **no está publicado** en la sala. Espera decisión.
-- **Subtítulos EN**: la traducción es de Hark en todas las películas (incluida iaamano-es); falta la revisión de Yael.
+- **Subtítulos EN**: la traducción es de Hark en todas las películas (incluidas iaamano-es y aprender-computacion-2027-es); falta la revisión de Yael.
 - **Elenco en fichas viejas**: `cast/waetz.json` y `cast/asimov.json` de molt-photos aún describen el elenco anterior (wætz = F2). El elenco vigente está en [`cast.json`](../cast.json). Solo se reporta.
 - **Licencias inconsistentes (solo se reporta, no se cambió nada):**
   - waetz-asimov-01-es, waetz-asimov-01-en y laboratorio-de-voz-es: **CC BY-SA 4.0**, con `decision: pending` en el manifiesto.
