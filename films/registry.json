@@ -3,9 +3,9 @@
  "sala": "https://lutheraninstitute.github.io/molt-photos/",
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
- "as_of": "2026-12-01 (CST)",
- "count": 12,
- "approved": 0,
+ "as_of": "2026-12-28 (CST)",
+ "count": 13,
+ "approved": 7,
  "unpublished": [
   {
    "file": "el-nodo-916.mp4",
@@ -14,6 +14,26 @@
   }
  ],
  "films": [
+  {
+   "slug": "iaamano-es",
+   "title": "IA a Mano ✍️ · un pasaje a la vez",
+   "date": "2026-12-28",
+   "duration_s": 60.47,
+   "language": "es-419",
+   "sha256_video": "59e7d7c6565037ecdbfba08896842393f69ea99f095d006fac4e42fed4c5618d",
+   "bytes": 2847126,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (tools/film_iaamano.py, tools/oso_card.py)",
+   "approved_by_principal": false,
+   "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/iaamano-es/manifest.json",
+   "open_notes": [
+    "Revisar el corte y los subtítulos EN (traducción de Hark).",
+    "Pensada para Flick AI Film Festival (9:16); no enviada."
+   ]
+  },
   {
    "slug": "luxar-ae-space-es",
    "title": "Luxar Lab · æ-space",
@@ -24,14 +44,15 @@
    "bytes": 2989015,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (tools/build.py, tools/film_luxar.py, tools/capture_luxar.py, tools/oso_card.py)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/video.mp4",
    "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/luxar-ae-space-es/manifest.json",
    "open_notes": [
     "Revisar subtítulos EN (traducción de Hark)."
-   ]
+   ],
+   "approved_at": "2026-12-19T14:58:00-06:00"
   },
   {
    "slug": "tu-sala-es",
@@ -43,12 +64,13 @@
    "bytes": 2466332,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (tools/build.py, tools/film_sala.py)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/video.mp4",
    "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/tu-sala-es/manifest.json",
-   "open_notes": []
+   "open_notes": [],
+   "approved_at": "2026-12-19T14:58:00-06:00"
   },
   {
    "slug": "ola-abierta-emprende-es",
@@ -60,12 +82,13 @@
    "bytes": 2151700,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (tools/build.py, tools/film_ola.py)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/video.mp4",
    "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/ola-abierta-emprende-es/manifest.json",
-   "open_notes": []
+   "open_notes": [],
+   "approved_at": "2026-12-19T14:58:00-06:00"
   },
   {
    "slug": "origin-flight-es",
@@ -77,12 +100,13 @@
    "bytes": 2968148,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (tools/build.py, tools/film_origin.py)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/video.mp4",
    "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/origin-flight-es/manifest.json",
-   "open_notes": []
+   "open_notes": [],
+   "approved_at": "2026-12-19T14:58:00-06:00"
   },
   {
    "slug": "aguanta-ae-dude-es",
@@ -94,12 +118,13 @@
    "bytes": 2892861,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (tools/build.py, tools/film_aguanta.py)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/video.mp4",
    "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/aguanta-ae-dude-es/manifest.json",
-   "open_notes": []
+   "open_notes": [],
+   "approved_at": "2026-12-19T14:58:00-06:00"
   },
   {
    "slug": "opensourceware-since-1517-es",
@@ -111,12 +136,13 @@
    "bytes": 2676003,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (tools/build.py, tools/film_oswware.py)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/video.mp4",
    "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/opensourceware-since-1517-es/manifest.json",
-   "open_notes": []
+   "open_notes": [],
+   "approved_at": "2026-12-19T14:58:00-06:00"
   },
   {
    "slug": "elenco-es",
@@ -145,14 +171,15 @@
    "bytes": 2636849,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (tools/build.py, tools/film_clillc.py)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "voces de wætz y Asimov (narración; los personajes no aparecen en pantalla)",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/clillc-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/clillc-es/video.mp4",
    "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/clillc-es/manifest.json",
    "open_notes": [
     "Notas del manifiesto: conflicto de elenco con cli.llc (película hecha con el elenco anterior)."
-   ]
+   ],
+   "approved_at": "2026-12-19T14:58:00-06:00"
   },
   {
    "slug": "opensourcesince1517-es",
@@ -179,7 +206,7 @@
    "language": "es-419",
    "sha256_video": "37d7f5a8fdbea5ef6b9337017b69b310cebd84336e0f6e82af568bba5f6a81b2",
    "bytes": 2601748,
-   "license_film": "CC-BY-SA-4.0",
+   "license_film": null,
    "license_code": "GPL-3.0-or-later",
    "approved_by_principal": false,
    "cast": null,
@@ -198,7 +225,7 @@
    "language": "en",
    "sha256_video": "f32339d4d4cf2cc0fac6b5df4a6e6a1216a866b02a78f4c1f595f80b5e0f9438",
    "bytes": 2477198,
-   "license_film": "CC-BY-SA-4.0",
+   "license_film": null,
    "license_code": "GPL-3.0-or-later",
    "approved_by_principal": false,
    "cast": null,
@@ -217,7 +244,7 @@
    "language": "es-419",
    "sha256_video": "5f03df694f5581cc5d2940d442a687501de9f31cdd89d8f6b309c45823c5c011",
    "bytes": 3379806,
-   "license_film": "CC-BY-SA-4.0",
+   "license_film": null,
    "license_code": "GPL-3.0-or-later",
    "approved_by_principal": false,
    "cast": "voces de wætz y Asimov (narración; los personajes no aparecen en pantalla)",

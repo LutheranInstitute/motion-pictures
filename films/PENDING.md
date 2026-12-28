@@ -1,23 +1,22 @@
 # Pendiente de Yael · Awaiting Yael
 
-Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-01 (CST). **Las 12 películas de la sala tienen `approved_by_principal: false`.** Nadie cambia ese valor salvo con el sí de Yael (Evidence ≠ Authority).
+Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **13 películas en la sala; 7 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
 
-## Aprobaciones pedidas expresamente
+## Sin aprobar
 | Película | Fecha | Estado |
 |---|---|---|
-| [ola-abierta-emprende-es](https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/) · Ola abierta: emprende | 2026-12-01 | sin aprobar |
-| [tu-sala-es](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/) · No empieces de cero: tu propia sala | 2026-12-01 | sin aprobar |
-| [luxar-ae-space-es](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/) · Luxar Lab · æ-space | 2026-12-01 | sin aprobar |
-| [origin-flight-es](https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/) · ORIGIN · æ://🛩️ (la película de origen) | 2026-12-01 | sin aprobar |
-| [opensourceware-since-1517-es](https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/) · Opensourceware since 1517 | 2026-12-01 | sin aprobar |
-| [aguanta-ae-dude-es](https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/) · ¿Aguanta æ dude? | 2026-12-01 | sin aprobar |
-| [clillc-es](https://lutheraninstitute.github.io/molt-photos/films/clillc-es/) · #CLI🍊LLC | 2026-11-30 | sin aprobar |
+| [iaamano-es](https://lutheraninstitute.github.io/molt-photos/films/iaamano-es/) · IA a Mano ✍️ · un pasaje a la vez | 2026-12-28 | sin aprobar · pensada para Flick AI Film Festival (9:16), no enviada |
+| [elenco-es](https://lutheraninstitute.github.io/molt-photos/films/elenco-es/) · #ELENCO | 2026-11-30 | sin aprobar |
+| [opensourcesince1517-es](https://lutheraninstitute.github.io/molt-photos/films/opensourcesince1517-es/) · #opensourcesince1517 | 2026-11-30 | sin aprobar |
+| [waetz-asimov-01-es](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-es/) · wætz & Asimov · 01 | 2026-11-29 | sin aprobar |
+| [waetz-asimov-01-en](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-en/) · wætz & Asimov · 01 (EN) | 2026-11-29 | sin aprobar |
+| [laboratorio-de-voz-es](https://lutheraninstitute.github.io/molt-photos/films/laboratorio-de-voz-es/) · Laboratorio de voz abierto | 2026-11-29 | sin aprobar |
 
-Las otras cinco (elenco-es, opensourcesince1517-es, waetz-asimov-01-es, waetz-asimov-01-en, laboratorio-de-voz-es) también están sin aprobar.
+Aprobadas (2026-12-19): ola-abierta-emprende-es, tu-sala-es, luxar-ae-space-es, origin-flight-es, opensourceware-since-1517-es, aguanta-ae-dude-es, clillc-es.
 
 ## Otros pendientes
 - **el-nodo-916.mp4**: existe en el taller, **no está publicado** en la sala. Espera decisión.
-- **Subtítulos EN de luxar-ae-space-es**: la traducción es de Hark; falta la revisión de Yael. (Lo mismo vale para el EN de todas las películas.)
+- **Subtítulos EN**: la traducción es de Hark en todas las películas (incluida iaamano-es); falta la revisión de Yael.
 - **Elenco en fichas viejas**: `cast/waetz.json` y `cast/asimov.json` de molt-photos aún describen el elenco anterior (wætz = F2). El elenco vigente está en [`cast.json`](../cast.json). Solo se reporta.
 - **Licencias inconsistentes (solo se reporta, no se cambió nada):**
   - waetz-asimov-01-es, waetz-asimov-01-en y laboratorio-de-voz-es: **CC BY-SA 4.0**, con `decision: pending` en el manifiesto.

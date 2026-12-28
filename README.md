@@ -23,18 +23,19 @@ Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](c
 ## Cartelera (12 películas, 0 aprobadas · verificado 2026-12-01)
 | Película | Título | Fecha | Duración | Licencia | Estado |
 |---|---|---|---|---|---|
-| [luxar-ae-space-es](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/) | Luxar Lab · æ-space | 2026-12-01 | 59.2 s | CC BY 4.0 | ⏳ sin aprobar |
-| [tu-sala-es](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/) | No empieces de cero: tu propia sala | 2026-12-01 | 60.73 s | CC BY 4.0 | ⏳ sin aprobar |
-| [ola-abierta-emprende-es](https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/) | Ola abierta: emprende | 2026-12-01 | 60.46 s | CC BY 4.0 | ⏳ sin aprobar |
-| [origin-flight-es](https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/) | ORIGIN · æ://🛩️ | 2026-12-01 | 61.08 s | CC BY 4.0 | ⏳ sin aprobar |
-| [aguanta-ae-dude-es](https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/) | ¿Aguanta æ dude? | 2026-12-01 | 60.12 s | CC BY 4.0 | ⏳ sin aprobar |
-| [opensourceware-since-1517-es](https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/) | Opensourceware since 1517 | 2026-12-01 | 58.3 s | CC BY 4.0 | ⏳ sin aprobar |
+| [iaamano-es](https://lutheraninstitute.github.io/molt-photos/films/iaamano-es/) | IA a Mano ✍️ · un pasaje a la vez | 2026-12-28 | 60.47 s | CC BY 4.0 | ⏳ sin aprobar |
+| [luxar-ae-space-es](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/) | Luxar Lab · æ-space | 2026-12-01 | 59.2 s | CC BY 4.0 | ✅ aprobada |
+| [tu-sala-es](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/) | No empieces de cero: tu propia sala | 2026-12-01 | 60.73 s | CC BY 4.0 | ✅ aprobada |
+| [ola-abierta-emprende-es](https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/) | Ola abierta: emprende | 2026-12-01 | 60.46 s | CC BY 4.0 | ✅ aprobada |
+| [origin-flight-es](https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/) | ORIGIN · æ://🛩️ | 2026-12-01 | 61.08 s | CC BY 4.0 | ✅ aprobada |
+| [aguanta-ae-dude-es](https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/) | ¿Aguanta æ dude? | 2026-12-01 | 60.12 s | CC BY 4.0 | ✅ aprobada |
+| [opensourceware-since-1517-es](https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/) | Opensourceware since 1517 | 2026-12-01 | 58.3 s | CC BY 4.0 | ✅ aprobada |
 | [elenco-es](https://lutheraninstitute.github.io/molt-photos/films/elenco-es/) | #ELENCO | 2026-11-30 | 54.43 s | CC BY 4.0 | ⏳ sin aprobar |
-| [clillc-es](https://lutheraninstitute.github.io/molt-photos/films/clillc-es/) | #CLI🍊LLC | 2026-11-30 | 59.77 s | CC BY 4.0 | ⏳ sin aprobar |
+| [clillc-es](https://lutheraninstitute.github.io/molt-photos/films/clillc-es/) | #CLI🍊LLC | 2026-11-30 | 59.77 s | CC BY 4.0 | ✅ aprobada |
 | [opensourcesince1517-es](https://lutheraninstitute.github.io/molt-photos/films/opensourcesince1517-es/) | #opensourcesince1517 | 2026-11-30 | 59.69 s | CC BY 4.0 | ⏳ sin aprobar |
-| [waetz-asimov-01-es](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-es/) | wætz & Asimov · 01 | 2026-11-29 | 23.5 s | CC BY-SA 4.0 | ⏳ sin aprobar |
-| [waetz-asimov-01-en](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-en/) | wætz & Asimov · 01 (EN) | 2026-11-29 | 23.5 s | CC BY-SA 4.0 | ⏳ sin aprobar |
-| [laboratorio-de-voz-es](https://lutheraninstitute.github.io/molt-photos/films/laboratorio-de-voz-es/) | Laboratorio de voz abierto | 2026-11-29 | 48.73 s | CC BY-SA 4.0 | ⏳ sin aprobar |
+| [waetz-asimov-01-es](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-es/) | wætz & Asimov · 01 | 2026-11-29 | 23.5 s | None | ⏳ sin aprobar |
+| [waetz-asimov-01-en](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-en/) | wætz & Asimov · 01 (EN) | 2026-11-29 | 23.5 s | None | ⏳ sin aprobar |
+| [laboratorio-de-voz-es](https://lutheraninstitute.github.io/molt-photos/films/laboratorio-de-voz-es/) | Laboratorio de voz abierto | 2026-11-29 | 48.73 s | None | ⏳ sin aprobar |
 
 Sin publicar: `el-nodo-916.mp4` (en el taller). Proponer una película nueva: plantilla de issue **Nueva película**.
 
