@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-28 (CST)",
- "count": 14,
+ "count": 15,
  "approved": 7,
  "unpublished": [
   {
@@ -14,6 +14,28 @@
   }
  ],
  "films": [
+  {
+   "slug": "conectados-instituto-es",
+   "title": "Conectados · Instituto Luterano",
+   "date": "2026-12-28",
+   "duration_s": 58.23,
+   "language": "es-419",
+   "sha256_video": "5fb6b5da8a12d38681f507529c35aa33b84f0b3509ba2999296b9b7f9995660d",
+   "bytes": 2747209,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (tools/film_conectados.py, tools/oso_card.py)",
+   "approved_by_principal": false,
+   "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/conectados-instituto-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/conectados-instituto-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/conectados-instituto-es/manifest.json",
+   "open_notes": [
+    "Revisar el corte, el guion (escrito por Hark sobre el propósito de Yael) y los subtítulos EN (traducción de Hark).",
+    "Revisar la página de enlaces https://lutheraninstitute.github.io/conectados/ (sin aprobar): confirmar que los códigos de Classroom pueden ir en una página pública (AGENTS.md de la sede: «El código de la clase vive solo en Classroom»).",
+    "Discord LUTERANA, TEOLOGIA🟣ai y Familias Cristianas: «pronto», sin invitación.",
+    "No enviada a ningún lado."
+   ]
+  },
   {
    "slug": "aprender-computacion-2027-es",
    "title": "¿Cómo aprender computación en 2027?",
