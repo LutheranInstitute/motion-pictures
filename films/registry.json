@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-28 (CST)",
- "count": 15,
+ "count": 16,
  "approved": 7,
  "unpublished": [
   {
@@ -14,6 +14,28 @@
   }
  ],
  "films": [
+  {
+   "slug": "telefono-enchiridion-2027-es",
+   "title": "Usar el teléfono como enchiridion en 2027",
+   "date": "2026-12-28",
+   "duration_s": 60.53,
+   "language": "es-419",
+   "sha256_video": "071a2ccbb235da51113665bbcb05fb5d83b0082dd69994bac3d9e9de94a02719",
+   "bytes": 2901857,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (tools/film_enchiridion.py, tools/oso_card.py)",
+   "approved_by_principal": false,
+   "cast": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/telefono-enchiridion-2027-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/telefono-enchiridion-2027-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/telefono-enchiridion-2027-es/manifest.json",
+   "open_notes": [
+    "Revisar el corte, el guion (escrito por Hark sobre el concepto que Yael aprobó) y los subtítulos EN (traducción de Hark).",
+    "Historia: «conocido como Enchiridion» (el título aparece en ediciones como Leipzig 1547 y en el Libro de Concordia; no se verificó el título de la primera edición de Wittenberg). Citas del Catecismo en español: versión de Hark de la trad. inglesa de 1921.",
+    "Pasaje: el taller solo inspecciona (no edita ni tiene «Guardar»); «tu copia» = «Descargar ejemplo». pasaje-30.æ y pasaje-ok.æ, hechos por Hark, están en films/telefono-enchiridion-2027-es/pasaje/. Probado en Chromium móvil emulado a 390 px, no en un teléfono físico.",
+    "No enviada a ningún lado."
+   ]
+  },
   {
    "slug": "conectados-instituto-es",
    "title": "Conectados · Instituto Luterano",

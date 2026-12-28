@@ -20,9 +20,10 @@ Todo lo que un agente necesita para dar seguimiento a las películas *motion pic
 
 Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](cast.json). Marca: [`brand.json`](brand.json). Registro: [`films/registry.json`](films/registry.json). Pendientes: [`films/PENDING.md`](films/PENDING.md).
 
-## Cartelera (15 películas, 7 aprobadas · verificado 2026-12-28)
+## Cartelera (16 películas, 7 aprobadas · verificado 2026-12-28)
 | Película | Título | Fecha | Duración | Licencia | Estado |
 |---|---|---|---|---|---|
+| [telefono-enchiridion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/telefono-enchiridion-2027-es/) | Usar el teléfono como enchiridion en 2027 | 2026-12-28 | 60.53 s | CC BY 4.0 | ⏳ sin aprobar |
 | [conectados-instituto-es](https://lutheraninstitute.github.io/molt-photos/films/conectados-instituto-es/) | Conectados · Instituto Luterano | 2026-12-28 | 58.23 s | CC BY 4.0 | ⏳ sin aprobar |
 | [aprender-computacion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/aprender-computacion-2027-es/) | ¿Cómo aprender computación en 2027? | 2026-12-28 | 60.47 s | CC BY 4.0 | ⏳ sin aprobar |
 | [iaamano-es](https://lutheraninstitute.github.io/molt-photos/films/iaamano-es/) | IA a Mano ✍️ · un pasaje a la vez | 2026-12-28 | 60.47 s | CC BY 4.0 | ⏳ sin aprobar |
