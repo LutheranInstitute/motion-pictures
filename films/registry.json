@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-28 (CST)",
- "count": 24,
+ "count": 25,
  "approved": 14,
  "unpublished": [
   {
@@ -180,6 +180,33 @@
     "Film terminado de Yael, publicado tal cual en edición OSW (archivos locales, CSP 'self', descargas simples, movimiento reducido).",
     "Licencia no declarada en el original: propuesta CC BY 4.0 / MIT pendiente de Yael.",
     "video.mp4 renderizado desde frame(t) (una pasada de 38 s)."
+   ]
+  },
+  {
+   "slug": "osw-02-duplica-un-space-es",
+   "title": "OSW · 02 · Duplicá un Space",
+   "kind": "live-html",
+   "date": "2026-12-28",
+   "duration_s": 60.0,
+   "language": "es-419",
+   "sha256_video": "663a0a6cf1558056b68718fac6591a85fd7ddf818bb01c5ec5c9d11080264cdf",
+   "bytes": 2299763,
+   "license_film": "CC-BY-4.0",
+   "license_code": "MIT (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "sin voces (film en HTML vivo, música WebAudio)",
+   "series": "OSW",
+   "episode": 2,
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/osw-02-duplica-un-space-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/osw-02-duplica-un-space-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/osw-02-duplica-un-space-es/manifest.json",
+   "offline": true,
+   "open_notes": [
+    "Revisar el corte y los subtítulos EN (traducción de Hark).",
+    "Serie OSW · 02, HTML vivo con la estructura de osw-01; sin voces; final æ dude neón fijo → L://.",
+    "UI de Hugging Face dibujada (formulario ilustrativo); resultado de «Probar ejemplo .æ» real.",
+    "Teaser de 03 «Forkeá en GitHub» (por hacer).",
+    "No enviada a ningún lado."
    ]
   },
   {
