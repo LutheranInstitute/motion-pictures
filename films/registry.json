@@ -4,8 +4,8 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-28 (CST)",
- "count": 23,
- "approved": 13,
+ "count": 24,
+ "approved": 14,
  "unpublished": [
   {
    "file": "el-nodo-916.mp4",
@@ -156,6 +156,30 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "attentionisallyouneed-en",
+   "title": "#attentionisallyouneed — American Engineering",
+   "kind": "live-html",
+   "date": "2026-12-28",
+   "duration_s": 38.0,
+   "language": "en (+es en vivo)",
+   "sha256_video": "d6b1ec8feb90b645a4be4d9bd91f96ffbadab163584b72d8bf6bdfd77acdb4d0",
+   "bytes": 3001792,
+   "license_film": "CC-BY-4.0 (pendiente de confirmar con Yael)",
+   "license_code": "MIT (pendiente de confirmar con Yael); three.js MIT; fuentes OFL",
+   "approved_by_principal": true,
+   "approval": "Yael, «Si», 2026-12-28",
+   "cast": "Yael Méndez (film propio; sin wætz/Asimov)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/attentionisallyouneed-en/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/attentionisallyouneed-en/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/attentionisallyouneed-en/manifest.json",
+   "offline": true,
+   "open_notes": [
+    "Film terminado de Yael, publicado tal cual en edición OSW (archivos locales, CSP 'self', descargas simples, movimiento reducido).",
+    "Licencia no declarada en el original: propuesta CC BY 4.0 / MIT pendiente de Yael.",
+    "video.mp4 renderizado desde frame(t) (una pasada de 38 s)."
    ]
   },
   {
