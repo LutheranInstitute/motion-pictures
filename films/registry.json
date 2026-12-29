@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-28 (CST)",
- "count": 22,
+ "count": 23,
  "approved": 13,
  "unpublished": [
   {
@@ -156,6 +156,30 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "osw-01-hombros-de-gigantes-es",
+   "title": "OSW · sobre hombros de gigantes",
+   "kind": "live-html",
+   "date": "2026-12-28",
+   "duration_s": 60.0,
+   "language": "es-419",
+   "sha256_video": "be316e67431ab3b7a276bd72d5c341c85de3569fc1ca5ccabe29e187d46851b1",
+   "bytes": 2087509,
+   "license_film": "CC-BY-4.0",
+   "license_code": "MIT (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "sin voces (film en HTML vivo, música WebAudio)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/osw-01-hombros-de-gigantes-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/osw-01-hombros-de-gigantes-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/osw-01-hombros-de-gigantes-es/manifest.json",
+   "offline": true,
+   "open_notes": [
+    "Revisar el corte y los subtítulos EN (traducción de Hark) y la glosa en español de la línea «Intent: …».",
+    "Primer film en HTML vivo: la página es la película; video.mp4 se renderizó desde frame(t). Sin voces de wætz/Asimov y final sin tarjeta Biblia del Oso (æ dude neón fijo → emblema L://), por diseño de página liviana y sin conexión.",
+    "Escenas de diff/inspección ilustrativas.",
+    "No enviada a ningún lado."
    ]
   },
   {

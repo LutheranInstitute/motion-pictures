@@ -1,6 +1,6 @@
 # Pendiente de Yael · Awaiting Yael
 
-Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **22 películas en la sala; 13 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
+Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **23 películas en la sala; 13 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
 
 ## Zacapamericana · Zacapa.ai (6 cortos de Yael)
 Aprobada por Yael («Ambos», 2026-12-28): serie propia, video enlazado desde el Space de Hugging Face CommandPrompt/ae. Pendiente: **licencia de los videos** (el README del Space dice MIT, sin licencia aparte para medios) y no hay subtítulos.
@@ -8,6 +8,7 @@ Aprobada por Yael («Ambos», 2026-12-28): serie propia, video enlazado desde el
 ## Sin aprobar
 | Película | Fecha | Estado |
 |---|---|---|
+| [osw-01-hombros-de-gigantes-es](https://lutheraninstitute.github.io/molt-photos/films/osw-01-hombros-de-gigantes-es/) · OSW · sobre hombros de gigantes | 2026-12-28 | sin aprobar · no enviada; primer film en HTML vivo (la página es la película, funciona sin conexión); sin voces; EN de Hark |
 | [telefono-enchiridion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/telefono-enchiridion-2027-es/) · Usar el teléfono como enchiridion en 2027 | 2026-12-28 | sin aprobar · no enviada; guion de Hark en voseo sobre el concepto de Yael; pasaje real en el taller æ.store (sin «Guardar»: tu copia = «Descargar ejemplo») |
 | [conectados-instituto-es](https://lutheraninstitute.github.io/molt-photos/films/conectados-instituto-es/) · Conectados · Instituto Luterano | 2026-12-28 | sin aprobar · no enviada; apunta a la página de enlaces /conectados/ (también sin aprobar: confirmar códigos de Classroom en página pública) |
 | [aprender-computacion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/aprender-computacion-2027-es/) · ¿Cómo aprender computación en 2027? | 2026-12-28 | sin aprobar · no enviada; guion en voseo (como la publicación de Yael) |

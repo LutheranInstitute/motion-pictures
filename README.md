@@ -20,7 +20,7 @@ Todo lo que un agente necesita para dar seguimiento a las películas *motion pic
 
 Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](cast.json). Marca: [`brand.json`](brand.json). Registro: [`films/registry.json`](films/registry.json). Pendientes: [`films/PENDING.md`](films/PENDING.md).
 
-## Cartelera (22 películas, 13 aprobadas · verificado 2026-12-28)
+## Cartelera (23 películas, 13 aprobadas · verificado 2026-12-28)
 | Película | Título | Fecha | Duración | Licencia | Estado |
 |---|---|---|---|---|---|
 | [zacapamericana-01-ruta-al-atlantico](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-01-ruta-al-atlantico/) | Zacapamericana · Ep. 01 · Ruta al Atlántico | 2026-12-28 | 64.0 s | MIT (Space; por confirmar) | ✅ aprobada |
@@ -29,6 +29,7 @@ Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](c
 | [zacapamericana-04-santorini](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-04-santorini/) | Zacapamericana · Ep. 04 · Santorini · El último escalón | 2026-12-28 | 49.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [zacapamericana-05-puente-de-coronado](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-05-puente-de-coronado/) | Zacapamericana · Ep. 05 · Llegando al puente de Coronado | 2026-12-28 | 47.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [zacapamericana-06-la-luz-que-llevamos](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-06-la-luz-que-llevamos/) | Zacapamericana · Ep. 06 · La luz que llevamos | 2026-12-28 | 60.0 s | MIT (Space; por confirmar) | ✅ aprobada |
+| [osw-01-hombros-de-gigantes-es](https://lutheraninstitute.github.io/molt-photos/films/osw-01-hombros-de-gigantes-es/) | OSW · sobre hombros de gigantes | 2026-12-28 | 60.0 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo |
 | [telefono-enchiridion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/telefono-enchiridion-2027-es/) | Usar el teléfono como enchiridion en 2027 | 2026-12-28 | 60.53 s | CC BY 4.0 | ⏳ sin aprobar |
 | [conectados-instituto-es](https://lutheraninstitute.github.io/molt-photos/films/conectados-instituto-es/) | Conectados · Instituto Luterano | 2026-12-28 | 58.23 s | CC BY 4.0 | ⏳ sin aprobar |
 | [aprender-computacion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/aprender-computacion-2027-es/) | ¿Cómo aprender computación en 2027? | 2026-12-28 | 60.47 s | CC BY 4.0 | ⏳ sin aprobar |
