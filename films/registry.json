@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-30 (CST)",
- "count": 26,
+ "count": 27,
  "approved": 14,
  "unpublished": [
   {
@@ -156,6 +156,31 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "bucle-ae-es",
+   "title": "EL BUCLE æ · Muchos agentes. Un principal.",
+   "kind": "live-html",
+   "date": "2026-12-30",
+   "duration_s": 60.5,
+   "language": "es-419",
+   "sha256_video": "6a1d2267d6552cd34dce3b30a4d1e18a531d51d4da365af31b54446bdd958ab6",
+   "bytes": 2914966,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/bucle-ae-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/bucle-ae-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/bucle-ae-es/manifest.json",
+   "offline": true,
+   "open_notes": [
+    "Revisar el corte y los subtítulos EN (traducción de Hark).",
+    "Texto fuente: LOOPS.md (THE æ LOOP) de Yæl; la voz lo resume, la pantalla lo da completo.",
+    "Caso Río Grande según commits c6ea74e / fc7cba4; la captura en vivo es de la versión con datos reales.",
+    "Loop Library: solo inspiración; el envío sigue en revisión privada.",
+    "No enviada a ningún lado."
    ]
   },
   {
