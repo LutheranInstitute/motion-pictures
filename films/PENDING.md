@@ -1,6 +1,6 @@
 # Pendiente de Yael · Awaiting Yael
 
-Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **25 películas en la sala; 14 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). `attentionisallyouneed-en` (film propio de Yael) aprobada con «Si» el 2026-12-28; licencia por confirmar. Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
+Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **26 películas en la sala; 14 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). `attentionisallyouneed-en` (film propio de Yael) aprobada con «Si» el 2026-12-28; licencia por confirmar. Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
 
 ## Zacapamericana · Zacapa.ai (6 cortos de Yael)
 Aprobada por Yael («Ambos», 2026-12-28): serie propia, video enlazado desde el Space de Hugging Face CommandPrompt/ae. Pendiente: **licencia de los videos** (el README del Space dice MIT, sin licencia aparte para medios) y no hay subtítulos.
@@ -8,6 +8,7 @@ Aprobada por Yael («Ambos», 2026-12-28): serie propia, video enlazado desde el
 ## Sin aprobar
 | Película | Fecha | Estado |
 |---|---|---|
+| [empieza-sobre-nuestros-hombros-es](https://lutheraninstitute.github.io/molt-photos/films/empieza-sobre-nuestros-hombros-es/) · Empieza sobre nuestros hombros · Agent Connect | 2026-12-30 | sin aprobar · no enviada; especial Serie OSW (Agent Connect), HTML vivo con voces, funciona sin conexión; regla según HANDOFF (docente ≠ alumno); chat dibujado ilustrativo; EN de Hark |
 | [osw-02-duplica-un-space-es](https://lutheraninstitute.github.io/molt-photos/films/osw-02-duplica-un-space-es/) · OSW · 02 · Duplicá un Space | 2026-12-28 | sin aprobar · no enviada; Serie OSW · 02, HTML vivo, funciona sin conexión; sin voces; UI de HF dibujada (formulario ilustrativo); EN de Hark |
 | [osw-01-hombros-de-gigantes-es](https://lutheraninstitute.github.io/molt-photos/films/osw-01-hombros-de-gigantes-es/) · OSW · sobre hombros de gigantes | 2026-12-28 | sin aprobar · no enviada; primer film en HTML vivo (la página es la película, funciona sin conexión); sin voces; EN de Hark |
 | [telefono-enchiridion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/telefono-enchiridion-2027-es/) · Usar el teléfono como enchiridion en 2027 | 2026-12-28 | sin aprobar · no enviada; guion de Hark en voseo sobre el concepto de Yael; pasaje real en el taller æ.store (sin «Guardar»: tu copia = «Descargar ejemplo») |

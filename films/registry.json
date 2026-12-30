@@ -3,8 +3,8 @@
  "sala": "https://lutheraninstitute.github.io/molt-photos/",
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
- "as_of": "2026-12-28 (CST)",
- "count": 25,
+ "as_of": "2026-12-30 (CST)",
+ "count": 26,
  "approved": 14,
  "unpublished": [
   {
@@ -180,6 +180,34 @@
     "Film terminado de Yael, publicado tal cual en edición OSW (archivos locales, CSP 'self', descargas simples, movimiento reducido).",
     "Licencia no declarada en el original: propuesta CC BY 4.0 / MIT pendiente de Yael.",
     "video.mp4 renderizado desde frame(t) (una pasada de 38 s)."
+   ]
+  },
+  {
+   "slug": "empieza-sobre-nuestros-hombros-es",
+   "title": "Empieza sobre nuestros hombros · Agent Connect",
+   "kind": "live-html",
+   "date": "2026-12-30",
+   "duration_s": 60.5,
+   "language": "es-419",
+   "sha256_video": "137f680d739685804fa062a1b0feeba8738d1f446c1b9bd8100c1435399fbfa9",
+   "bytes": 2867214,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "series": "OSW",
+   "special": "Agent Connect",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/empieza-sobre-nuestros-hombros-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/empieza-sobre-nuestros-hombros-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/empieza-sobre-nuestros-hombros-es/manifest.json",
+   "offline": true,
+   "open_notes": [
+    "Revisar el corte y los subtítulos EN (traducción de Hark).",
+    "Líneas 8–11 de Yael (cierre), adaptadas a voseo.",
+    "La regla sigue a HANDOFF.md: publicar/merge/Classroom/calificar = solo el docente (el brief decía «solo vos»).",
+    "Especial de la Serie OSW sin número (el 03 «Forkeá en GitHub» sigue libre).",
+    "Chat del asistente dibujado e ilustrativo; zacapa.ai dibujado con textos literales.",
+    "No enviada a ningún lado."
    ]
   },
   {

@@ -20,7 +20,7 @@ Todo lo que un agente necesita para dar seguimiento a las películas *motion pic
 
 Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](cast.json). Marca: [`brand.json`](brand.json). Registro: [`films/registry.json`](films/registry.json). Pendientes: [`films/PENDING.md`](films/PENDING.md).
 
-## Cartelera (25 películas, 14 aprobadas · verificado 2026-12-28)
+## Cartelera (26 películas, 14 aprobadas · verificado 2026-12-28)
 | Película | Título | Fecha | Duración | Licencia | Estado |
 |---|---|---|---|---|---|
 | [zacapamericana-01-ruta-al-atlantico](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-01-ruta-al-atlantico/) | Zacapamericana · Ep. 01 · Ruta al Atlántico | 2026-12-28 | 64.0 s | MIT (Space; por confirmar) | ✅ aprobada |
@@ -30,6 +30,7 @@ Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](c
 | [zacapamericana-05-puente-de-coronado](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-05-puente-de-coronado/) | Zacapamericana · Ep. 05 · Llegando al puente de Coronado | 2026-12-28 | 47.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [zacapamericana-06-la-luz-que-llevamos](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-06-la-luz-que-llevamos/) | Zacapamericana · Ep. 06 · La luz que llevamos | 2026-12-28 | 60.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [attentionisallyouneed-en](https://lutheraninstitute.github.io/molt-photos/films/attentionisallyouneed-en/) | #attentionisallyouneed — American Engineering | 2026-12-28 | 38.0 s | CC BY 4.0 (por confirmar) | ✅ aprobada · HTML vivo · film de Yael |
+| [empieza-sobre-nuestros-hombros-es](https://lutheraninstitute.github.io/molt-photos/films/empieza-sobre-nuestros-hombros-es/) | Empieza sobre nuestros hombros · Agent Connect | 2026-12-30 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces |
 | [osw-02-duplica-un-space-es](https://lutheraninstitute.github.io/molt-photos/films/osw-02-duplica-un-space-es/) | OSW · 02 · Duplicá un Space | 2026-12-28 | 60.0 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo |
 | [osw-01-hombros-de-gigantes-es](https://lutheraninstitute.github.io/molt-photos/films/osw-01-hombros-de-gigantes-es/) | OSW · sobre hombros de gigantes | 2026-12-28 | 60.0 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo |
 | [telefono-enchiridion-2027-es](https://lutheraninstitute.github.io/molt-photos/films/telefono-enchiridion-2027-es/) | Usar el teléfono como enchiridion en 2027 | 2026-12-28 | 60.53 s | CC BY 4.0 | ⏳ sin aprobar |
