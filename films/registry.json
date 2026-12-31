@@ -3,8 +3,8 @@
  "sala": "https://lutheraninstitute.github.io/molt-photos/",
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
- "as_of": "2026-12-30 (CST)",
- "count": 27,
+ "as_of": "2026-12-31 (CST)",
+ "count": 28,
  "approved": 14,
  "unpublished": [
   {
@@ -156,6 +156,30 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "nuestro-2026-es",
+   "title": "Nuestro 2026 · De octubre a diciembre",
+   "kind": "live-html",
+   "date": "2026-12-31",
+   "duration_s": 60.6,
+   "language": "es-419",
+   "sha256_video": "d89db666fd6cbe7d61863288e4b9156620d1d60472d26dd0ab5b431068636894",
+   "bytes": 2941645,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/nuestro-2026-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/nuestro-2026-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/nuestro-2026-es/manifest.json",
+   "offline": true,
+   "open_notes": [
+    "Revisar el corte y los subtítulos EN (traducción de Hark).",
+    "Cubre solo de octubre a diciembre de 2026: el registro de Hark empieza el 2026-10-07.",
+    "Fechas tomadas de las notas de trabajo de Hark; final con la dirección 2027 de Yael (2026-12-31 11:21 CST): 🆓PC:// y æ:///DAO son planes; tinyINKLING sin medir; nada sobre dinero ni datos de estudiantes.",
+    "No enviada a ningún lado."
    ]
   },
   {
