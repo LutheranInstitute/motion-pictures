@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
- "count": 39,
+ "count": 42,
  "approved": 21,
  "unpublished": [
   {
@@ -213,6 +213,81 @@
     "«Listo para distribuir»: Hark no la envió a ningún lado; distribuir lo decide Yael."
    ],
    "approval": "Yael, «Listo para distribuir.», 2026-12-31 23:57 CST (chat; sin sello Pægr)"
+  },
+  {
+   "slug": "ael-net-es",
+   "title": "æl.net · la puerta de entrada común",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "es-419",
+   "sha256_video": "010c5f62088708142a0600a5cf214e8b3df88eccfa524604870a153f9cce831a",
+   "bytes": 2934006,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/ael-net-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/ael-net-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/ael-net-es/manifest.json",
+   "offline": true,
+   "series": "serie de las puertas (en/es/pt) · después de llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "pc://mail marcado DISEÑO / POTENCIAL / SIN CONECTAR; solo el sitio en vivo (ORÆGN, captura 390 px del 2027-01-01) es real.",
+    "El sitio Hostinger del brief ya no está en vivo: se omitió.",
+    "No enviada a ningún lado."
+   ]
+  },
+  {
+   "slug": "ael-net-en",
+   "title": "æl.net · the common front door",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "en",
+   "sha256_video": "eea196225ae45662b86f99379dedd064f7ed3a819b25e739f97c9c5abc5160ea",
+   "bytes": 2933395,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/ael-net-en/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/ael-net-en/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/ael-net-en/manifest.json",
+   "offline": true,
+   "series": "serie de las puertas (en/es/pt) · después de llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "pc://mail marcado DISEÑO / POTENCIAL / SIN CONECTAR; solo el sitio en vivo (ORÆGN, captura 390 px del 2027-01-01) es real.",
+    "El sitio Hostinger del brief ya no está en vivo: se omitió.",
+    "No enviada a ningún lado."
+   ]
+  },
+  {
+   "slug": "ael-net-pt",
+   "title": "æl.net · a porta de entrada comum",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "pt-BR",
+   "sha256_video": "6cfb08a55525ef42db866b5ac49e596d04534b2d4611f8fc84be81c22f8cc799",
+   "bytes": 2931335,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/ael-net-pt/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/ael-net-pt/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/ael-net-pt/manifest.json",
+   "offline": true,
+   "series": "serie de las puertas (en/es/pt) · después de llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "pc://mail marcado DISEÑO / POTENCIAL / SIN CONECTAR; solo el sitio en vivo (ORÆGN, captura 390 px del 2027-01-01) es real.",
+    "El sitio Hostinger del brief ya no está en vivo: se omitió.",
+    "PT con voces Kokoro-82M pt-BR (pm_alex / pf_dora), sintéticas, sin clonar; capturas en EN (el sitio no tiene PT)."
+   ]
   },
   {
    "slug": "iaamano-com-es",
