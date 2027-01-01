@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
- "count": 36,
+ "count": 39,
  "approved": 21,
  "unpublished": [
   {
@@ -213,6 +213,84 @@
     "«Listo para distribuir»: Hark no la envió a ningún lado; distribuir lo decide Yael."
    ],
    "approval": "Yael, «Listo para distribuir.», 2026-12-31 23:57 CST (chat; sin sello Pægr)"
+  },
+  {
+   "slug": "iaamano-com-es",
+   "title": "iaamano.com · IA a Mano",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "es-419",
+   "sha256_video": "ad21f9324d36ca41bf205fcba3a498b32648952f2bfb132d06039f2fb56c1b71",
+   "bytes": 2940153,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-com-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-com-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/iaamano-com-es/manifest.json",
+   "offline": true,
+   "series": "puertas (en/es/pt) · iaamano.com, después de llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "iaamano.com redirige hoy a myaelmendez.github.io: «sitio propio» marcado POTENCIAL.",
+    "Pasaje 1 real (osw-package b9a3d66): inválido → válido; 26 pruebas medidas el 2027-01-01.",
+    "No enviada a ningún lado.",
+    "Distinta de iaamano-es (película de la clase)."
+   ]
+  },
+  {
+   "slug": "iaamano-com-en",
+   "title": "iaamano.com · IA a Mano",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "en",
+   "sha256_video": "d3f452bec05a25843f40cc4e7b484bc5f8a72f729ff7d58bf1931a8944cabbaf",
+   "bytes": 2941911,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-com-en/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-com-en/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/iaamano-com-en/manifest.json",
+   "offline": true,
+   "series": "puertas (en/es/pt) · iaamano.com, después de llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "iaamano.com redirige hoy a myaelmendez.github.io: «sitio propio» marcado POTENCIAL.",
+    "Pasaje 1 real (osw-package b9a3d66): inválido → válido; 26 pruebas medidas el 2027-01-01.",
+    "No enviada a ningún lado.",
+    "Distinta de iaamano-es (película de la clase)."
+   ]
+  },
+  {
+   "slug": "iaamano-com-pt",
+   "title": "iaamano.com · IA a Mano",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "pt-BR",
+   "sha256_video": "6ef213361380da032b84e40e0de3878d5f4f084d9e363a11922e5435299efc11",
+   "bytes": 2934297,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-com-pt/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-com-pt/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/iaamano-com-pt/manifest.json",
+   "offline": true,
+   "series": "puertas (en/es/pt) · iaamano.com, después de llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "iaamano.com redirige hoy a myaelmendez.github.io: «sitio propio» marcado POTENCIAL.",
+    "Pasaje 1 real (osw-package b9a3d66): inválido → válido; 26 pruebas medidas el 2027-01-01.",
+    "PT con voces Kokoro-82M pt-BR (pm_alex / pf_dora), sintéticas, sin clonar.",
+    "Distinta de iaamano-es (película de la clase)."
+   ]
   },
   {
    "slug": "ae-store-es",
