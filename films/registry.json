@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-31 (CST)",
- "count": 29,
+ "count": 32,
  "approved": 14,
  "unpublished": [
   {
@@ -184,6 +184,81 @@
     "GitHub Pages no se muestra (zacapa-ai trae CNAME zacapa.ai).",
     "Teaser de 04 «Conversá» (por hacer).",
     "No enviada a ningún lado."
+   ]
+  },
+  {
+   "slug": "llm-store-es",
+   "title": "llm.store · la tienda para .llm",
+   "kind": "live-html",
+   "date": "2026-12-31",
+   "duration_s": 60.5,
+   "language": "es-419",
+   "sha256_video": "b1e09bb5c83ae3e52fa612d8a1ee7c41b0a8389ce409f24a0ad10787260a79bb",
+   "bytes": 2912572,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/llm-store-es/manifest.json",
+   "offline": true,
+   "series": "llm.store (en/es/pt)",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Estante .llm → máquina marcado POTENCIAL / SIN CONECTAR; solo el LAB es real (captura 2026-12-31).",
+    "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
+    "No enviada a ningún lado."
+   ]
+  },
+  {
+   "slug": "llm-store-en",
+   "title": "llm.store · the store for .llm",
+   "kind": "live-html",
+   "date": "2026-12-31",
+   "duration_s": 60.5,
+   "language": "en",
+   "sha256_video": "18f45ed158fa5d13bbd038079e1eb62b37beab9e34349d1aec8669e29f5a3a86",
+   "bytes": 2914465,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX sha256 fe6d9187…ae46, dizione phonemizer)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-en/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-en/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/llm-store-en/manifest.json",
+   "offline": true,
+   "series": "llm.store (en/es/pt)",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Estante .llm → máquina marcado POTENCIAL / SIN CONECTAR; solo el LAB es real (captura 2026-12-31).",
+    "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
+    "No enviada a ningún lado."
+   ]
+  },
+  {
+   "slug": "llm-store-pt",
+   "title": "llm.store · a loja para .llm",
+   "kind": "live-html",
+   "date": "2026-12-31",
+   "duration_s": 60.5,
+   "language": "pt-BR",
+   "sha256_video": "6390c4eb7e2a3d1997c70ac5a95b41b03dedf7011eea48511e86184b5a8989ad",
+   "bytes": 2915188,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-pt/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-pt/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/llm-store-pt/manifest.json",
+   "offline": true,
+   "series": "llm.store (en/es/pt)",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Estante .llm → máquina marcado POTENCIAL / SIN CONECTAR; solo el LAB es real (captura 2026-12-31).",
+    "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
+    "PT con voces Kokoro-82M pt-BR (pm_alex / pf_dora), sintéticas, sin clonar."
    ]
   },
   {
