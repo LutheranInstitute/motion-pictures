@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-31 (CST)",
- "count": 32,
+ "count": 33,
  "approved": 15,
  "unpublished": [
   {
@@ -156,6 +156,34 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "osw-04-conversa-es",
+   "title": "OSW · 04 · Conversá",
+   "kind": "live-html",
+   "series": "OSW",
+   "episode": 4,
+   "date": "2026-12-31",
+   "duration_s": 60.0,
+   "language": "es-419",
+   "sha256_video": "9df598002d424da76a61ac6467f6dc5e1bb0e0008748fe45456161e2e3233474",
+   "bytes": 2877462,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/osw-04-conversa-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/osw-04-conversa-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/osw-04-conversa-es/manifest.json",
+   "offline": true,
+   "open_notes": [
+    "Revisar el corte y los subtítulos EN (traducción de Hark).",
+    "Serie OSW · 04, HTML vivo con voces; Agent Connect de zacapa.ai (6531381): solo «Abrir en ChatGPT» probado; Claude y WhatsApp sin probar.",
+    "Página de zacapa.ai y chat dibujados; respuesta del agente ilustrativa (escrita por Hark a partir del README).",
+    "Cita HANDOFF.md (reglas) y CURRICULUM.md módulo 2 · Estudiar.",
+    "Teaser «Inspeccioná» sin número de episodio.",
+    "No enviada a ningún lado."
    ]
   },
   {
