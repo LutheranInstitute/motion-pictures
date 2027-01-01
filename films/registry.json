@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
- "count": 45,
+ "count": 46,
  "approved": 21,
  "unpublished": [
   {
@@ -156,6 +156,32 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "scorae-es",
+   "title": "scoræ · partitura hecha de código",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "es-419",
+   "sha256_video": "fd356cf17e6c6d9e31151f58474e1697926e408eebd209e7c5e4949da67155ca",
+   "bytes": 2932103,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/scorae-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/scorae-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/scorae-es/manifest.json",
+   "offline": true,
+   "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
+   "open_notes": [
+    "Revisar el corte; los subtítulos EN son de Hark.",
+    "Titanium solo como datos de estructura (Wikipedia, Hooktheory); la banda sonora usa material de Alloy.",
+    "El «resorte» se presenta como el modelo del estudio.",
+    "Orbit Score 0.1 es un borrador; no es braille musical para músicos ciegos.",
+    "No enviada a ningún lado."
    ]
   },
   {
