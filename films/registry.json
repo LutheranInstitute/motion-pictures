@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
- "count": 47,
+ "count": 48,
  "approved": 22,
  "unpublished": [
   {
@@ -156,6 +156,31 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "danubio-azul-orbit",
+   "title": "El Danubio azul · Orbit",
+   "kind": "music-reel",
+   "date": "2027-01-01",
+   "duration_s": 73.7,
+   "language": "zxx (instrumental; cues ES/EN)",
+   "sha256_video": "c2992815bc2147ac6640636a7f4a4e74fdc14208b1e6e6b6c99bded62f55c30f",
+   "bytes": 3046135,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0 (scoræ)",
+   "approved_by_principal": false,
+   "cast": "sin voces · Johann Strauss II, Op. 314 (dominio público), arr. Yæl Méndez · #opensourceware, samples VSCO 2 CE (CC0), hecha con scoræ",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/danubio-azul-orbit/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/danubio-azul-orbit/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/danubio-azul-orbit/manifest.json",
+   "source": "https://github.com/LutheranInstitute/scorae/tree/main/tracks/danubio-azul",
+   "open_notes": [
+    "Yæl aprobó publicar («También se agrega al instituto», 2027-01-01), no el corte final.",
+    "Reel musical sin voces ni finale æ dude / L:// (tiene su propia tarjeta de créditos).",
+    "Orbit Score 0.2-draft es una propuesta, no adoptada.",
+    "Cues EN de Hark, pendientes de revisión.",
+    "No enviada a ningún lado."
    ]
   },
   {
