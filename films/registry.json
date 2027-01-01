@@ -5,7 +5,7 @@
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
  "count": 36,
- "approved": 15,
+ "approved": 21,
  "unpublished": [
   {
    "file": "el-nodo-916.mp4",
@@ -225,7 +225,7 @@
    "bytes": 2928995,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-es/video.mp4",
@@ -233,11 +233,13 @@
    "offline": true,
    "series": "æ.store (en/es/pt) · companion of llm.store",
    "open_notes": [
-    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Traducción EN de Hark: revisadas y aprobadas por Yael en el mismo mensaje (2027-01-01).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Estante de paquetes .æ marcado POTENCIAL / SIN CONECTAR; solo el inspector (vista previa de solo lectura) es real (captura 2026-12-31).",
     "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
-    "No enviada a ningún lado."
-   ]
+    "Hark no la envió a ningún lado; distribuir lo decide Yael."
+   ],
+   "approval": "Yael, «I saw all 6 approved», 2027-01-01 02:47 CST (chat de Hark; sin sello Pægr; incluye las traducciones EN/PT)"
   },
   {
    "slug": "ae-store-en",
@@ -250,7 +252,7 @@
    "bytes": 2930763,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-en/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-en/video.mp4",
@@ -258,11 +260,13 @@
    "offline": true,
    "series": "æ.store (en/es/pt) · companion of llm.store",
    "open_notes": [
-    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Traducción EN de Hark: revisadas y aprobadas por Yael en el mismo mensaje (2027-01-01).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Estante de paquetes .æ marcado POTENCIAL / SIN CONECTAR; solo el inspector (vista previa de solo lectura) es real (captura 2026-12-31).",
     "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
-    "No enviada a ningún lado."
-   ]
+    "Hark no la envió a ningún lado; distribuir lo decide Yael."
+   ],
+   "approval": "Yael, «I saw all 6 approved», 2027-01-01 02:47 CST (chat de Hark; sin sello Pægr; incluye las traducciones EN/PT)"
   },
   {
    "slug": "ae-store-pt",
@@ -275,7 +279,7 @@
    "bytes": 2929495,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-pt/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-pt/video.mp4",
@@ -283,11 +287,14 @@
    "offline": true,
    "series": "æ.store (en/es/pt) · companion of llm.store",
    "open_notes": [
-    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Traducciones EN y PT de Hark: revisadas y aprobadas por Yael en el mismo mensaje (2027-01-01).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Estante de paquetes .æ marcado POTENCIAL / SIN CONECTAR; solo el inspector (vista previa de solo lectura) es real (captura 2026-12-31).",
     "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
-    "PT con voces Kokoro-82M pt-BR (pm_alex / pf_dora), sintéticas, sin clonar."
-   ]
+    "PT con voces Kokoro-82M pt-BR (pm_alex / pf_dora), sintéticas, sin clonar.",
+    "Hark no la envió a ningún lado; distribuir lo decide Yael."
+   ],
+   "approval": "Yael, «I saw all 6 approved», 2027-01-01 02:47 CST (chat de Hark; sin sello Pægr; incluye las traducciones EN/PT)"
   },
   {
    "slug": "llm-store-es",
@@ -300,7 +307,7 @@
    "bytes": 2912572,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-es/video.mp4",
@@ -308,11 +315,13 @@
    "offline": true,
    "series": "llm.store (en/es/pt)",
    "open_notes": [
-    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Traducción EN de Hark: revisadas y aprobadas por Yael en el mismo mensaje (2027-01-01).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Estante .llm → máquina marcado POTENCIAL / SIN CONECTAR; solo el LAB es real (captura 2026-12-31).",
     "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
-    "No enviada a ningún lado."
-   ]
+    "Hark no la envió a ningún lado; distribuir lo decide Yael."
+   ],
+   "approval": "Yael, «I saw all 6 approved», 2027-01-01 02:47 CST (chat de Hark; sin sello Pægr; incluye las traducciones EN/PT)"
   },
   {
    "slug": "llm-store-en",
@@ -325,7 +334,7 @@
    "bytes": 2914465,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX sha256 fe6d9187…ae46, dizione phonemizer)",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-en/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-en/video.mp4",
@@ -333,11 +342,13 @@
    "offline": true,
    "series": "llm.store (en/es/pt)",
    "open_notes": [
-    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Traducción EN de Hark: revisadas y aprobadas por Yael en el mismo mensaje (2027-01-01).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Estante .llm → máquina marcado POTENCIAL / SIN CONECTAR; solo el LAB es real (captura 2026-12-31).",
     "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
-    "No enviada a ningún lado."
-   ]
+    "Hark no la envió a ningún lado; distribuir lo decide Yael."
+   ],
+   "approval": "Yael, «I saw all 6 approved», 2027-01-01 02:47 CST (chat de Hark; sin sello Pægr; incluye las traducciones EN/PT)"
   },
   {
    "slug": "llm-store-pt",
@@ -350,7 +361,7 @@
    "bytes": 2915188,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-pt/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-pt/video.mp4",
@@ -358,11 +369,14 @@
    "offline": true,
    "series": "llm.store (en/es/pt)",
    "open_notes": [
-    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "Traducciones EN y PT de Hark: revisadas y aprobadas por Yael en el mismo mensaje (2027-01-01).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Estante .llm → máquina marcado POTENCIAL / SIN CONECTAR; solo el LAB es real (captura 2026-12-31).",
     "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
-    "PT con voces Kokoro-82M pt-BR (pm_alex / pf_dora), sintéticas, sin clonar."
-   ]
+    "PT con voces Kokoro-82M pt-BR (pm_alex / pf_dora), sintéticas, sin clonar.",
+    "Hark no la envió a ningún lado; distribuir lo decide Yael."
+   ],
+   "approval": "Yael, «I saw all 6 approved», 2027-01-01 02:47 CST (chat de Hark; sin sello Pægr; incluye las traducciones EN/PT)"
   },
   {
    "slug": "nuestro-2026-es",
