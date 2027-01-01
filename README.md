@@ -20,7 +20,7 @@ Todo lo que un agente necesita para dar seguimiento a las películas *motion pic
 
 Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](cast.json). Marca: [`brand.json`](brand.json). Registro: [`films/registry.json`](films/registry.json). Pendientes: [`films/PENDING.md`](films/PENDING.md).
 
-## Cartelera (32 películas, 14 aprobadas · verificado 2026-12-28)
+## Cartelera (32 películas, 15 aprobadas · verificado 2026-12-31)
 | Película | Título | Fecha | Duración | Licencia | Estado |
 |---|---|---|---|---|---|
 | [zacapamericana-01-ruta-al-atlantico](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-01-ruta-al-atlantico/) | Zacapamericana · Ep. 01 · Ruta al Atlántico | 2026-12-28 | 64.0 s | MIT (Space; por confirmar) | ✅ aprobada |
@@ -29,7 +29,7 @@ Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](c
 | [zacapamericana-04-santorini](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-04-santorini/) | Zacapamericana · Ep. 04 · Santorini · El último escalón | 2026-12-28 | 49.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [zacapamericana-05-puente-de-coronado](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-05-puente-de-coronado/) | Zacapamericana · Ep. 05 · Llegando al puente de Coronado | 2026-12-28 | 47.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [zacapamericana-06-la-luz-que-llevamos](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-06-la-luz-que-llevamos/) | Zacapamericana · Ep. 06 · La luz que llevamos | 2026-12-28 | 60.0 s | MIT (Space; por confirmar) | ✅ aprobada |
-| [osw-03-forkea-en-github-es](https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/) | OSW · 03 · Forkeá en GitHub | 2026-12-31 | 60.0 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · Serie OSW 03 |
+| [osw-03-forkea-en-github-es](https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/) | OSW · 03 · Forkeá en GitHub | 2026-12-31 | 60.0 s | CC BY 4.0 | ✅ aprobada («Listo para distribuir.», 2026-12-31) · HTML vivo · voces · Serie OSW 03 · EN de Hark |
 | [llm-store-es](https://lutheraninstitute.github.io/molt-photos/films/llm-store-es/) | llm.store · la tienda para .llm | 2026-12-31 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · es-419 |
 | [llm-store-en](https://lutheraninstitute.github.io/molt-photos/films/llm-store-en/) | llm.store · the store for .llm | 2026-12-31 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · en |
 | [llm-store-pt](https://lutheraninstitute.github.io/molt-photos/films/llm-store-pt/) | llm.store · a loja para .llm | 2026-12-31 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · pt-BR |

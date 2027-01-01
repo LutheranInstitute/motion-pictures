@@ -1,14 +1,18 @@
 # Pendiente de Yael · Awaiting Yael
 
-Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **32 películas en la sala; 14 aprobadas** por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos). `attentionisallyouneed-en` (film propio de Yael) aprobada con «Si» el 2026-12-28; licencia por confirmar. Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
+Verificado contra los manifiestos de `LutheranInstitute/molt-photos` el 2026-12-28 (CST). **32 películas en la sala; 15 aprobadas**: 7 cortes aprobados por Yael el 2026-12-19 14:58 CST («Approve those 7 cuts», commit 0454d22 de molt-photos); `attentionisallyouneed-en` (film propio de Yael) aprobada con «Si» el 2026-12-28, licencia por confirmar; los 6 Zacapamericana («Ambos», 2026-12-28); `osw-03-forkea-en-github-es` con «Listo para distribuir.» el 2026-12-31 23:57 CST. Nadie cambia `approved_by_principal` salvo con el sí de Yael (Evidence ≠ Authority).
 
 ## Zacapamericana · Zacapa.ai (6 cortos de Yael)
 Aprobada por Yael («Ambos», 2026-12-28): serie propia, video enlazado desde el Space de Hugging Face CommandPrompt/ae. Pendiente: **licencia de los videos** (el README del Space dice MIT, sin licencia aparte para medios) y no hay subtítulos.
 
+## Aprobadas por chat
+| Película | Fecha | Aprobación |
+|---|---|---|
+| [osw-03-forkea-en-github-es](https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/) · OSW · 03 · Forkeá en GitHub | 2026-12-31 | ✅ Yael Méndez, «Listo para distribuir.» (2026-12-31 23:57 CST). Sin sello Pægr (exención OSW-14 hasta que Yael la selle o decida). Subtítulos EN: traducción de Hark. Hark no la distribuyó. |
+
 ## Sin aprobar
 | Película | Fecha | Estado |
 |---|---|---|
-| [osw-03-forkea-en-github-es](https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/) · OSW · 03 · Forkeá en GitHub | 2026-12-31 | sin aprobar · no enviada; Serie OSW · 03, HTML vivo con voces, funciona sin conexión; fork de LutheranInstitute/zacapa-ai; UI de GitHub dibujada (formularios ilustrativos); regla de HANDOFF.md citada; EN de Hark |
 | [llm-store-es](https://lutheraninstitute.github.io/molt-photos/films/llm-store-es/) · llm.store · la tienda para .llm | 2026-12-31 | sin aprobar · no enviada; HTML vivo con voces (es-419); potencial de llm.store, estante→máquina marcado POTENCIAL; LAB real (captura 390 px); EN de Hark |
 | [llm-store-en](https://lutheraninstitute.github.io/molt-photos/films/llm-store-en/) · llm.store · the store for .llm | 2026-12-31 | sin aprobar · no enviada; HTML vivo con voces (en); potencial de llm.store, estante→máquina marcado POTENCIAL; LAB real (captura 390 px); traducción de Hark; EN de Hark |
 | [llm-store-pt](https://lutheraninstitute.github.io/molt-photos/films/llm-store-pt/) · llm.store · a loja para .llm | 2026-12-31 | sin aprobar · no enviada; HTML vivo con voces (pt-BR); potencial de llm.store, estante→máquina marcado POTENCIAL; LAB real (captura 390 px); voces Kokoro pt-BR; traducción de Hark; EN de Hark |

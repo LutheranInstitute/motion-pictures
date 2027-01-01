@@ -5,7 +5,7 @@
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2026-12-31 (CST)",
  "count": 32,
- "approved": 14,
+ "approved": 15,
  "unpublished": [
   {
    "file": "el-nodo-916.mp4",
@@ -171,20 +171,20 @@
    "bytes": 2764877,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (M2 +2.0) y Asimov (F2 −1.5)",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/video.mp4",
    "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/osw-03-forkea-en-github-es/manifest.json",
    "offline": true,
    "open_notes": [
-    "Revisar el corte y los subtítulos EN (traducción de Hark).",
+    "Subtítulos EN: traducción de Hark (Yael aprobó el corte; el EN sigue marcado como de Hark).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Serie OSW · 03, HTML vivo con voces; repo de práctica LutheranInstitute/zacapa-ai (público; MIT + CC BY 4.0).",
     "UI de GitHub dibujada (formularios ilustrativos); pasos según docs.github.com (Fork a repository, Editing files).",
-    "GitHub Pages no se muestra (zacapa-ai trae CNAME zacapa.ai).",
-    "Teaser de 04 «Conversá» (por hacer).",
-    "No enviada a ningún lado."
-   ]
+    "«Listo para distribuir»: Hark no la envió a ningún lado; distribuir lo decide Yael."
+   ],
+   "approval": "Yael, «Listo para distribuir.», 2026-12-31 23:57 CST (chat; sin sello Pægr)"
   },
   {
    "slug": "llm-store-es",
