@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
- "count": 42,
+ "count": 45,
  "approved": 21,
  "unpublished": [
   {
@@ -213,6 +213,78 @@
     "«Listo para distribuir»: Hark no la envió a ningún lado; distribuir lo decide Yael."
    ],
    "approval": "Yael, «Listo para distribuir.», 2026-12-31 23:57 CST (chat; sin sello Pægr)"
+  },
+  {
+   "slug": "privateclient-ai-es",
+   "title": "PrivateClient.ai · pc://",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "es-419",
+   "sha256_video": "aa82c167eaa4c83cc1f35d46cd22f4204581a83fd7fa2fc2955309b7f318bbd2",
+   "bytes": 2930010,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/privateclient-ai-es/manifest.json",
+   "offline": true,
+   "series": "PrivateClient.ai (en/es/pt) · puerta siguiente a llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "PÆGR real (captura del Space CommandPrompt/paegr, 2027-01-01); pc://mail = DISEÑO (solo TEST); pc://key = POTENCIAL / SIN CONECTAR; edición Private Client empaquetada, sin desplegar (privateclient.ai/cli/paegr/ → 404).",
+    "No enviada a ningún lado."
+   ]
+  },
+  {
+   "slug": "privateclient-ai-en",
+   "title": "PrivateClient.ai · pc://",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "en",
+   "sha256_video": "8de7ab7fe25f1b014d4d998e8a59111293849555efdfccc11a75a9fb5809364c",
+   "bytes": 2938051,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-en/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-en/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/privateclient-ai-en/manifest.json",
+   "offline": true,
+   "series": "PrivateClient.ai (en/es/pt) · puerta siguiente a llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "PÆGR real (captura del Space CommandPrompt/paegr, 2027-01-01); pc://mail = DISEÑO (solo TEST); pc://key = POTENCIAL / SIN CONECTAR; edición Private Client empaquetada, sin desplegar (privateclient.ai/cli/paegr/ → 404).",
+    "No enviada a ningún lado."
+   ]
+  },
+  {
+   "slug": "privateclient-ai-pt",
+   "title": "PrivateClient.ai · pc://",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 60.5,
+   "language": "pt-BR",
+   "sha256_video": "cef96aaa8ef27878dfdb045613bed220ac71a2bfb41ae5c5e18b69a6280187f2",
+   "bytes": 2932613,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-pt/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-pt/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/privateclient-ai-pt/manifest.json",
+   "offline": true,
+   "series": "PrivateClient.ai (en/es/pt) · puerta siguiente a llm.store y æ.store",
+   "open_notes": [
+    "Revisar el corte; EN y PT son traducciones de Hark.",
+    "PÆGR real (captura del Space CommandPrompt/paegr, 2027-01-01); pc://mail = DISEÑO (solo TEST); pc://key = POTENCIAL / SIN CONECTAR; edición Private Client empaquetada, sin desplegar (privateclient.ai/cli/paegr/ → 404).",
+    "PT con voces Kokoro-82M pt-BR (pm_alex / pf_dora), sintéticas, sin clonar."
+   ]
   },
   {
    "slug": "ael-net-es",

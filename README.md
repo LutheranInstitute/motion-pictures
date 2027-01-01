@@ -20,7 +20,7 @@ Todo lo que un agente necesita para dar seguimiento a las películas *motion pic
 
 Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](cast.json). Marca: [`brand.json`](brand.json). Registro: [`films/registry.json`](films/registry.json). Pendientes: [`films/PENDING.md`](films/PENDING.md).
 
-## Cartelera (42 películas, 21 aprobadas · verificado 2027-01-01)
+## Cartelera (45 películas, 21 aprobadas · verificado 2027-01-01)
 | Película | Título | Fecha | Duración | Licencia | Estado |
 |---|---|---|---|---|---|
 | [zacapamericana-01-ruta-al-atlantico](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-01-ruta-al-atlantico/) | Zacapamericana · Ep. 01 · Ruta al Atlántico | 2026-12-28 | 64.0 s | MIT (Space; por confirmar) | ✅ aprobada |
@@ -31,6 +31,9 @@ Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](c
 | [zacapamericana-06-la-luz-que-llevamos](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-06-la-luz-que-llevamos/) | Zacapamericana · Ep. 06 · La luz que llevamos | 2026-12-28 | 60.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [osw-04-conversa-es](https://lutheraninstitute.github.io/molt-photos/films/osw-04-conversa-es/) | OSW · 04 · Conversá | 2026-12-31 | 60.0 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · Serie OSW 04 |
 | [osw-03-forkea-en-github-es](https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/) | OSW · 03 · Forkeá en GitHub | 2026-12-31 | 60.0 s | CC BY 4.0 | ✅ aprobada («Listo para distribuir.», 2026-12-31) · HTML vivo · voces · Serie OSW 03 · EN de Hark |
+| [privateclient-ai-es](https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-es/) | PrivateClient.ai · pc:// | 2027-01-01 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · es-419 |
+| [privateclient-ai-en](https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-en/) | PrivateClient.ai · pc:// | 2027-01-01 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · en |
+| [privateclient-ai-pt](https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-pt/) | PrivateClient.ai · pc:// | 2027-01-01 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · pt-BR |
 | [ael-net-es](https://lutheraninstitute.github.io/molt-photos/films/ael-net-es/) | æl.net · la puerta de entrada común | 2027-01-01 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · es-419 |
 | [ael-net-en](https://lutheraninstitute.github.io/molt-photos/films/ael-net-en/) | æl.net · the common front door | 2027-01-01 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · en |
 | [ael-net-pt](https://lutheraninstitute.github.io/molt-photos/films/ael-net-pt/) | æl.net · a porta de entrada comum | 2027-01-01 | 60.5 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · pt-BR |
