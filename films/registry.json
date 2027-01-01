@@ -5,7 +5,7 @@
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
  "count": 46,
- "approved": 20,
+ "approved": 22,
  "unpublished": [
   {
    "file": "el-nodo-916.mp4",
@@ -169,7 +169,7 @@
    "bytes": 2932103,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/scorae-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/scorae-es/video.mp4",
@@ -177,12 +177,14 @@
    "offline": true,
    "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
    "open_notes": [
-    "Revisar el corte; los subtítulos EN son de Hark.",
+    "Traducción EN de Hark: revisada y aprobada por Yael en el mismo mensaje (2027-01-01).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Titanium solo como datos de estructura (Wikipedia, Hooktheory); la banda sonora usa material de Alloy.",
     "El «resorte» se presenta como el modelo del estudio.",
     "Orbit Score 0.1 es un borrador; no es braille musical para músicos ciegos.",
-    "No enviada a ningún lado."
-   ]
+    "Hark no la envió a ningún lado; distribuir lo decide Yael."
+   ],
+   "approval": "Yael, «Todo», 2027-01-01 13:54 CST (chat de Hark; sin sello Pægr) · incluye la traducción EN"
   },
   {
    "slug": "osw-04-conversa-es",
@@ -476,7 +478,7 @@
    "bytes": 2949012,
    "license_film": "CC-BY-4.0",
    "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
    "url": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-es/",
    "video_url": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-es/video.mp4",
@@ -484,14 +486,16 @@
    "offline": true,
    "series": "æ.store (en/es/pt) · companion of llm.store",
    "open_notes": [
-    "Banda sonora cambiada el 2027-01-01 (Yael dijo que sí a conectarla): scoræ reemplaza la música WebAudio; la imagen, las voces y los subtítulos no cambian. El corte nuevo espera la revisión de Yael (approved_by_principal false; se quitó la exención OSW-14).",
+    "Banda sonora cambiada el 2027-01-01 (Yael dijo que sí a conectarla): scoræ reemplaza la música WebAudio; la imagen, las voces y los subtítulos no cambian. El corte nuevo fue aprobado por Yael con «Todo» (2027-01-01 13:54 CST).",
+    "Aprobada por chat, sin sello Pægr: exención OSW-14 en molt-photos proofs/exemptions.json hasta que Yael la selle en /paegr/ o decida.",
     "Traducción EN de Hark revisada por Yael (2027-01-01); los subtítulos no cambiaron.",
     "Estante de paquetes .æ marcado POTENCIAL / SIN CONECTAR; solo el inspector (vista previa de solo lectura) es real (captura 2026-12-31).",
     "26 pruebas medidas en osw-package b9a3d66; la spec es una propuesta.",
     "Hark no la envió a ningún lado; distribuir lo decide Yael."
    ],
    "previous_approval": "Yael, «I saw all 6 approved», 2027-01-01 02:47 CST (chat de Hark; sin sello Pægr; incluye las traducciones EN/PT) · cubría el corte anterior (banda sonora WebAudio)",
-   "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg) · assets/score.m4a, nueva 2027-01-01"
+   "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg) · assets/score.m4a, nueva 2027-01-01",
+   "approval": "Yael, «Todo», 2027-01-01 13:54 CST (chat de Hark; sin sello Pægr) · cubre el corte nuevo con la banda sonora scoræ"
   },
   {
    "slug": "ae-store-en",
