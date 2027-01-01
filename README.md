@@ -20,7 +20,7 @@ Todo lo que un agente necesita para dar seguimiento a las películas *motion pic
 
 Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](cast.json). Marca: [`brand.json`](brand.json). Registro: [`films/registry.json`](films/registry.json). Pendientes: [`films/PENDING.md`](films/PENDING.md).
 
-## Cartelera (46 películas, 22 aprobadas · verificado 2027-01-01)
+## Cartelera (47 películas, 22 aprobadas · verificado 2027-01-01)
 | Película | Título | Fecha | Duración | Licencia | Estado |
 |---|---|---|---|---|---|
 | [zacapamericana-01-ruta-al-atlantico](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-01-ruta-al-atlantico/) | Zacapamericana · Ep. 01 · Ruta al Atlántico | 2026-12-28 | 64.0 s | MIT (Space; por confirmar) | ✅ aprobada |
@@ -29,6 +29,7 @@ Guía completa para agentes: **[AGENTS.md](AGENTS.md)**. Elenco: [`cast.json`](c
 | [zacapamericana-04-santorini](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-04-santorini/) | Zacapamericana · Ep. 04 · Santorini · El último escalón | 2026-12-28 | 49.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [zacapamericana-05-puente-de-coronado](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-05-puente-de-coronado/) | Zacapamericana · Ep. 05 · Llegando al puente de Coronado | 2026-12-28 | 47.0 s | MIT (Space; por confirmar) | ✅ aprobada |
 | [zacapamericana-06-la-luz-que-llevamos](https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-06-la-luz-que-llevamos/) | Zacapamericana · Ep. 06 · La luz que llevamos | 2026-12-28 | 60.0 s | MIT (Space; por confirmar) | ✅ aprobada |
+| [sixteen-dots](https://lutheraninstitute.github.io/molt-photos/films/sixteen-dots/) | Sixteen Dots | 2027-01-01 | 70.0 s | CC BY 4.0 | ⏳ sin aprobar (publicación OK «Si 👏») · reel musical · instrumental · scoræ · cues EN de Hark |
 | [scorae-es](https://lutheraninstitute.github.io/molt-photos/films/scorae-es/) | scoræ · partitura hecha de código | 2027-01-01 | 60.5 s | CC BY 4.0 | ✅ aprobada («Todo», 2027-01-01) · HTML vivo · voces · banda sonora scoræ · es-419 · EN revisada |
 | [osw-04-conversa-es](https://lutheraninstitute.github.io/molt-photos/films/osw-04-conversa-es/) | OSW · 04 · Conversá | 2026-12-31 | 60.0 s | CC BY 4.0 | ⏳ sin aprobar · HTML vivo · voces · Serie OSW 04 |
 | [osw-03-forkea-en-github-es](https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/) | OSW · 03 · Forkeá en GitHub | 2026-12-31 | 60.0 s | CC BY 4.0 | ✅ aprobada («Listo para distribuir.», 2026-12-31) · HTML vivo · voces · Serie OSW 03 · EN de Hark |

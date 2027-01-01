@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
- "count": 46,
+ "count": 47,
  "approved": 22,
  "unpublished": [
   {
@@ -156,6 +156,30 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "sixteen-dots",
+   "title": "Sixteen Dots",
+   "kind": "music-reel",
+   "date": "2027-01-01",
+   "duration_s": 70.0,
+   "language": "zxx (instrumental; cues ES/EN)",
+   "sha256_video": "1f11dea909e4bc0de182b2a36b15640b7e2b07d2c7dfd7141694bbb2f5bc2b85",
+   "bytes": 3110991,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0 (scoræ)",
+   "approved_by_principal": false,
+   "cast": "sin voces · música Sixteen Dots (Yæl Méndez · #opensourceware, hecha con scoræ)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/sixteen-dots/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/sixteen-dots/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/sixteen-dots/manifest.json",
+   "source": "https://github.com/LutheranInstitute/scorae/tree/main/tracks/sixteen-dots",
+   "open_notes": [
+    "Yæl aprobó publicar («Si 👏», 2027-01-01), no el corte final.",
+    "Reel musical sin voces ni finale æ dude / L:// (tiene su propia tarjeta final).",
+    "Cues EN de Hark, pendientes de revisión.",
+    "No enviada a ningún lado."
    ]
   },
   {
