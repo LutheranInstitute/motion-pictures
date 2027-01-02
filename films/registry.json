@@ -4,7 +4,7 @@
  "source_repo": "https://github.com/LutheranInstitute/molt-photos",
  "built_from": "motion_pictures.json + films/*/manifest.json de molt-photos",
  "as_of": "2027-01-01 (CST)",
- "count": 48,
+ "count": 49,
  "approved": 22,
  "unpublished": [
   {
@@ -156,6 +156,32 @@
     "Sin subtítulos (la serie no los publica).",
     "Licencia de los videos por confirmar con Yael.",
     "Video servido desde Hugging Face, no copiado al repo."
+   ]
+  },
+  {
+   "slug": "todo-lo-que-puedo-es",
+   "title": "Todo lo que yo puedo, tú puedes · OSW para empezar",
+   "kind": "live-html",
+   "date": "2027-01-01",
+   "duration_s": 61.0,
+   "language": "es-419",
+   "sha256_video": "d447c7eddc71b21b796363fd3b103b93471cde9d756a5bef6687708ff42995c8",
+   "bytes": 3023342,
+   "license_film": "CC-BY-4.0",
+   "license_code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "approved_by_principal": false,
+   "cast": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "url": "https://lutheraninstitute.github.io/molt-photos/films/todo-lo-que-puedo-es/",
+   "video_url": "https://lutheraninstitute.github.io/molt-photos/films/todo-lo-que-puedo-es/video.mp4",
+   "manifest": "https://github.com/LutheranInstitute/molt-photos/blob/main/films/todo-lo-que-puedo-es/manifest.json",
+   "offline": true,
+   "music": "Richard Wagner, Tristan und Isolde, Prelude (Einleitung), WWV 90 (public domain) · arrangement «Tristán · Orbit» Yæl Méndez · #opensourceware · VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell), CC0 1.0",
+   "open_notes": [
+    "Revisar el corte; los subtítulos EN son de Hark.",
+    "Film maestro: OSW para quien recién empieza; frase de Yael «Todo lo que yo puedo hacer, quiero que tú puedas».",
+    "No se afirma que Yael acuñó «opensourceware» (opensourceware.net, 2002, en pantalla).",
+    "Suavizado: «más de cuarenta años», «casi cualquier computadora».",
+    "No enviada a ningún lado."
    ]
   },
   {
